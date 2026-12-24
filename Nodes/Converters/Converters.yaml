@@ -1,0 +1,33 @@
+Name: Converters
+Type: ConvertersCategoryFolder
+Children:
+- Name: ExpressionEvaluator1
+  Id: g=249ddebebdd476a0a2157cf2c046ab24
+  Supertype: ExpressionEvaluator
+  ReferenceType: HasComponent
+  Children:
+  - Name: Expression
+    Type: BaseDataVariableType
+    DataType: String
+    ReferenceType: HasParameter
+    ModellingRule: Optional
+    Value: "{0} < 1"
+  - Name: ns=9;Source0
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ReferenceType: HasSource
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+- Name: TemperatureDispFormatting
+  Id: g=a607af85e41b765ea44e462e1674bad4
+  Supertype: StringFormatter
+  ReferenceType: HasComponent
+  Children:
+  - Name: Format
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    ReferenceType: HasParameter
+    ModellingRule: Optional
+    Value: {"LocaleId":"en-US","Text":"d0"}

@@ -1,0 +1,16 @@
+Name: Groups
+Id: g=33ac98afcbbcd645bc8146197074cc43
+Type: GroupsCategoryFolder
+Children:
+- Name: Default Security
+  Id: g=4a35cfd0050f0f81e9eb09242387ac84
+  Type: GroupType
+- Name: Security Level 2
+  Id: g=3a3a545a9aaf732bc510df7b6e7fbd08
+  Type: GroupType
+- Name: Security Level 1
+  Id: g=6101e85455478dbfc15d7d98d78efe49
+  Type: GroupType
+- Name: Security Level 3
+  Id: g=52b140563ab4445987b9031200acaa89
+  Type: GroupType

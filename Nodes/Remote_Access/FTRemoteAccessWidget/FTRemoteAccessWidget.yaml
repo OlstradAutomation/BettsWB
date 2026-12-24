@@ -1,0 +1,4 @@
+Name: FTRemoteAccessWidget
+Type: FolderType
+Children:
+- File: FTRemoteAccessWidgetComponents/FTRemoteAccessWidgetComponents.yaml

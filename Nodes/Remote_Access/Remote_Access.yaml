@@ -1,0 +1,4 @@
+Name: Remote Access
+Type: FolderType
+Children:
+- File: FTRemoteAccessWidget/FTRemoteAccessWidget.yaml

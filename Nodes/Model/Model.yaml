@@ -1,0 +1,76 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: TestBit_1
+  Id: g=57663c18fe073e1cbd1b1853998f1da5
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: Test_Float
+  Type: BaseDataVariableType
+  DataType: Float
+  Value: 15.357999801635742
+- Name: VisibilityExample
+  Type: BaseDataVariableType
+  DataType: Boolean
+  ValueRank: 2
+  ArrayDimensions: [1,10]
+- Name: BurnerCycle
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: RecipeSelect
+  Type: BaseDataVariableType
+  DataType: Int16
+- Name: DateTime Edit Enable
+  Id: g=03ec683b2c93120fde05af2b35a34e5b
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: WB Error Manual Control Status
+  Id: g=13a289d5d20a8c407ddab32d74da222a
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: Infeed Error Enable
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: WB Error PopUp Enable
+  Type: BaseDataVariableType
+  DataType: Int32
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../CommDrivers/RAEtherNet_IPDriver1/RAEtherNet_IPStation1/Tags/Controller Tags/WB/Ctl/WBManual"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Test_Sint
+  Id: g=e41aaf11ad0fbc75d842b545898aceda
+  Type: BaseDataVariableType
+  DataType: SByte
+- Name: Test Color
+  Type: BaseDataVariableType
+  DataType: Float
+- Name: Recipe Profile V2
+  Id: g=1709319f15ac8cba16e614383d190140
+  Type: BaseObjectType
+  Children:
+  - Name: Diameter
+    Type: BaseDataVariableType
+    DataType: Float
+  - Name: Heat Time
+    Type: BaseDataVariableType
+    DataType: Float
+  - Name: Quench Time
+    Type: BaseDataVariableType
+    DataType: Float
+  - Name: Draw Time
+    Type: BaseDataVariableType
+    DataType: Float
+- Name: UserChange Enable
+  Id: g=699b41c8fa66d9cf5755008d7eff0585
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: BarDiameter
+  Type: BaseDataVariableType
+  DataType: Float
