@@ -133,15 +133,15 @@ Project:
    Module: FTOptix.NetLogic
    Version: 4.0
  Statistics:
-  TotalNodeCount: 59391
-  Objects: 5008
-  ObjectTypes: 55
-  Variables: 54019
+  TotalNodeCount: 59666
+  Objects: 5048
+  ObjectTypes: 56
+  Variables: 54252
   VariableTypes: 131
   DataTypes: 131
-  Methods: 47
-  References: 123
+  Methods: 48
+  References: 124
   ReferenceTypes: 0
-  Files: 45
+  Files: 46
  Nodes:
  - File: Nodes/BettsWB.yaml
