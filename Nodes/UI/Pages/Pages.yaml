@@ -11984,7 +11984,7 @@ Children:
         Type: BaseVariableType
         DataType: Size
         ModellingRule: Optional
-        Value: 186.0
+        Value: 184.0
       - Name: TopMargin
         Type: BaseVariableType
         DataType: Size
@@ -12161,7 +12161,7 @@ Children:
         Type: BaseVariableType
         DataType: Size
         ModellingRule: Optional
-        Value: 134.0
+        Value: 132.0
     - Name: InZoneLabel4
       Type: Label
       Children:
@@ -12212,7 +12212,7 @@ Children:
         Type: BaseVariableType
         DataType: Size
         ModellingRule: Optional
-        Value: 144.0
+        Value: 142.0
   - Name: BurnerZones Group
     Type: Rectangle
     Children:
