@@ -18,7 +18,7 @@ Children:
 - Name: FilePath
   Type: BaseDataVariableType
   DataType: AbsoluteResourceUri
-  Value: "file://mac/Home/Desktop/BettsSpring-680/BettsSpringHW.L5X"
+  Value: "file://mac/Home/Desktop/Betts/BettsSpringHW2026.ACD"
 - Name: Variable1
   Type: BaseDataVariableType
   DataType: Int32
