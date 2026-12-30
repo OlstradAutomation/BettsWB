@@ -162,6 +162,36 @@ Children:
     Children:
     - Name: Default
       Type: LabelStyle
+    - Name: Title_small
+      Type: LabelStyle
+      Children:
+      - Name: TextColor
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#000000"
+      - Name: FontWeight
+        Type: BaseDataVariableType
+        DataType: FontWeightEnum
+        Value: 800
+      - Name: FontSize
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: 15.0
+    - Name: title
+      Type: LabelStyle
+      Children:
+      - Name: TextColor
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#000000"
+      - Name: FontWeight
+        Type: BaseDataVariableType
+        DataType: FontWeightEnum
+        Value: 800
+      - Name: FontSize
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: 17.0
   - Name: RadioButtonStyles
     Type: BaseObjectType
     Children:

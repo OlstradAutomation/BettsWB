@@ -91,7 +91,7 @@ Children:
       - Name: Text
         Type: BaseDataVariableType
         DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"Please confirm that you want to stop the Oven:"}
+        Value: {"LocaleId":"en-US","Text":"Please confirm that you want to stop the Pyro:"}
       - Name: HorizontalAlignment
         Type: BaseVariableType
         DataType: HorizontalAlignment
@@ -160,7 +160,7 @@ Children:
         - Name: DynamicLink
           Type: DynamicLink
           DataType: NodePath
-          Value: "../../../StopVariable"
+          Value: "/Objects/BettsWB/CommDrivers/RAEtherNet_IPDriver1/RAEtherNet_IPStation1/Tags/Controller Tags/Pyro/cmd/Stop"
           Children:
           - Name: Mode
             Type: BaseVariableType
@@ -170,7 +170,7 @@ Children:
       - Name: Text
         Type: BaseDataVariableType
         DataType: LocalizedText
-        Value: {"LocaleId":"en-US","Text":"Stop \nOven"}
+        Value: {"LocaleId":"en-US","Text":"Stop \nPyro"}
       - Name: LeftMargin
         Type: BaseVariableType
         DataType: Size
