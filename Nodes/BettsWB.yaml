@@ -211,6 +211,12 @@ Children:
         Type: BaseDataVariableType
         DataType: Double
         Value: 1.0
+      - Class: Reference
+        Target: ns=3;i=1464
+        Direction: Forward
+      - Class: Reference
+        Target: ns=3;i=1472
+        Direction: Forward
   - Name: MaxNumberOfWebConnections
     Type: BaseDataVariableType
     DataType: UInt32
