@@ -133,14 +133,14 @@ Project:
    Module: FTOptix.NetLogic
    Version: 4.0
  Statistics:
-  TotalNodeCount: 59666
-  Objects: 5048
-  ObjectTypes: 56
-  Variables: 54252
+  TotalNodeCount: 59766
+  Objects: 5059
+  ObjectTypes: 57
+  Variables: 54340
   VariableTypes: 131
   DataTypes: 131
   Methods: 48
-  References: 124
+  References: 125
   ReferenceTypes: 0
   Files: 46
  Nodes:
