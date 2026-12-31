@@ -1666,7 +1666,7 @@ Children:
         Type: BaseVariableType
         DataType: Size
         ModellingRule: Optional
-        Value: 67.0
+        Value: 20.0
       - Name: TopMargin
         Type: BaseVariableType
         DataType: Size
@@ -1792,7 +1792,7 @@ Children:
         - Name: DynamicLink
           Type: DynamicLink
           DataType: NodePath
-          Value: "/Objects/BettsWB/CommDrivers/RAEtherNet_IPDriver1/RAEtherNet_IPStation1/Tags/Controller Tags/FirstArticle/Qty"
+          Value: "/Objects/BettsWB/CommDrivers/RAEtherNet_IPDriver1/RAEtherNet_IPStation1/Tags/Controller Tags/WB/_1stArticle/Qty"
           Children:
           - Name: Mode
             Type: BaseVariableType
@@ -1808,7 +1808,7 @@ Children:
         Type: BaseVariableType
         DataType: Size
         ModellingRule: Optional
-        Value: -926.0
+        Value: -1020.0
       - Name: TopMargin
         Type: BaseVariableType
         DataType: Size
@@ -1866,7 +1866,7 @@ Children:
         - Name: DynamicLink
           Type: DynamicLink
           DataType: NodePath
-          Value: "/Objects/BettsWB/CommDrivers/RAEtherNet_IPDriver1/RAEtherNet_IPStation1/Tags/Controller Tags/FirstArticle/ctdQty/ACC"
+          Value: "/Objects/BettsWB/CommDrivers/RAEtherNet_IPDriver1/RAEtherNet_IPStation1/Tags/Controller Tags/WB/_1stArticle/ctdQty/ACC"
           Children:
           - Name: Mode
             Type: BaseVariableType
@@ -1886,12 +1886,12 @@ Children:
         Type: BaseVariableType
         DataType: Size
         ModellingRule: Optional
-        Value: -806.0
+        Value: -900.0
       - Name: TopMargin
         Type: BaseVariableType
         DataType: Size
         ModellingRule: Optional
-        Value: 134.0
+        Value: 135.0
       - Name: FontSize
         Type: BaseDataVariableType
         DataType: Size
@@ -3078,7 +3078,7 @@ Children:
         Type: BaseVariableType
         DataType: Size
         ModellingRule: Optional
-        Value: 67.0
+        Value: 20.0
       - Name: TopMargin
         Type: BaseVariableType
         DataType: Size
@@ -3204,7 +3204,7 @@ Children:
         - Name: DynamicLink
           Type: DynamicLink
           DataType: NodePath
-          Value: "/Objects/BettsWB/CommDrivers/RAEtherNet_IPDriver1/RAEtherNet_IPStation1/Tags/Controller Tags/FirstArticle/SkipQty"
+          Value: "/Objects/BettsWB/CommDrivers/RAEtherNet_IPDriver1/RAEtherNet_IPStation1/Tags/Controller Tags/WB/_1stArticle/SkipQty"
           Children:
           - Name: Mode
             Type: BaseVariableType
@@ -3220,7 +3220,7 @@ Children:
         Type: BaseVariableType
         DataType: Size
         ModellingRule: Optional
-        Value: -926.0
+        Value: -1020.0
       - Name: TopMargin
         Type: BaseVariableType
         DataType: Size
@@ -3278,7 +3278,7 @@ Children:
         - Name: DynamicLink
           Type: DynamicLink
           DataType: NodePath
-          Value: "/Objects/BettsWB/CommDrivers/RAEtherNet_IPDriver1/RAEtherNet_IPStation1/Tags/Controller Tags/FirstArticle/ctdSkipQty/ACC"
+          Value: "/Objects/BettsWB/CommDrivers/RAEtherNet_IPDriver1/RAEtherNet_IPStation1/Tags/Controller Tags/WB/_1stArticle/ctdSkipQty/ACC"
           Children:
           - Name: Mode
             Type: BaseVariableType
@@ -3298,12 +3298,12 @@ Children:
         Type: BaseVariableType
         DataType: Size
         ModellingRule: Optional
-        Value: -806.0
+        Value: -900.0
       - Name: TopMargin
         Type: BaseVariableType
         DataType: Size
         ModellingRule: Optional
-        Value: 175.0
+        Value: 176.0
       - Name: FontSize
         Type: BaseDataVariableType
         DataType: Size
@@ -3452,7 +3452,7 @@ Children:
         Type: BaseVariableType
         DataType: Size
         ModellingRule: Optional
-        Value: -928.0
+        Value: -1022.0
     - Name: Rem
       Type: Label
       Children:
@@ -3499,7 +3499,7 @@ Children:
         Type: BaseVariableType
         DataType: Size
         ModellingRule: Optional
-        Value: -806.0
+        Value: -900.0
     - Name: Walking Beam Positions Group
       Type: Rectangle
       Children:

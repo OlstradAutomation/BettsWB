@@ -2,213 +2,6 @@ Name: DataTypes
 Type: FolderType
 Children:
 - Class: DataType
-  Name: udtBCUstat
-  Id: g=b387836a7a61e69838b5043fe2fa4498
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "udtBCUstat",
-    "DataType": {
-     "IdType": 2,
-     "Id": "b387836a7a61e69838b5043fe2fa4498",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "B1On",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "B2On",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "SysFault",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "FaultLockOut",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "SafetyShutdown",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Warning",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "PowerOn",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ManualEN",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "resrv00",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "resrv01",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "AirOn",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "PurgeON",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "HtON",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ready",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "B1Flame",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "B2Flame",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "MenoxON",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "resrv11",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "resrv12",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "resrv13",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "resrv14",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "resrv15",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "resrv16",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "resrv17",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "B1RAWFS",
-      "DataType": {
-       "Id": 3
-      }
-     },{
-      "Name": "B2RAWFS",
-      "DataType": {
-       "Id": 3
-      }
-     },{
-      "Name": "StatusCode",
-      "DataType": {
-       "Id": 3
-      }
-     },{
-      "Name": "FaultSignals",
-      "DataType": {
-       "Id": 5
-      }
-     },{
-      "Name": "WarnSignals",
-      "DataType": {
-       "Id": 5
-      }
-     },{
-      "Name": "RemTimers",
-      "DataType": {
-       "Id": 5
-      }
-     },{
-      "Name": "DevTemp",
-      "DataType": {
-       "Id": 5
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtBCUstat"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: 'AB:1769_DO16:I:0'
-  Id: g=d64d2af33944566889333c85cc394fed
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "AB:1769_DO16:I:0",
-    "DataType": {
-     "IdType": 2,
-     "Id": "d64d2af33944566889333c85cc394fed",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "Fault",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "ReadBack",
-      "DataType": {
-       "Id": 4
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"AB:1769_DO16:I:0"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
   Name: 'AB:PowerFlex525V_E_B341499D:I:0'
   Id: g=c2ba4ff26b2988f48ace6cdcf7324c43
   Supertype: Structure
@@ -335,44 +128,50 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: udtQTMemory
-  Id: g=8639605c3e245d84f4779662afc58020
+  Name: udtInfCmd
+  Id: g=0e970da0b7ea27a59c31ae3c55487c15
   Supertype: Structure
   StructDefinition: 
    {
-    "Name": "udtQTMemory",
+    "Name": "udtInfCmd",
     "DataType": {
      "IdType": 2,
-     "Id": "8639605c3e245d84f4779662afc58020",
+     "Id": "0e970da0b7ea27a59c31ae3c55487c15",
      "Namespace": 32
     },
     "Fields": [{
-      "Name": "tmrDelay",
-      "DataType": {
-       "IdType": 2,
-       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
-       "Namespace": 32
-      }
-     },{
-      "Name": "tmrPending",
-      "DataType": {
-       "IdType": 2,
-       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
-       "Namespace": 32
-      }
-     },{
-      "Name": "Pending",
+      "Name": "JOG",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "Reset",
+      "Name": "STEP",
       "DataType": {
        "Id": 1
+      }
+     },{
+      "Name": "ON",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "BARREQUEST",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CablePull",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "VFDSpeed",
+      "DataType": {
+       "Id": 6
       }
      }]
    }
-  DisplayName: {"LocaleId":"","Text":"udtQTMemory"}
+  DisplayName: {"LocaleId":"","Text":"udtInfCmd"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -380,78 +179,34 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: 'AB:1769_DO16:C:0'
-  Id: g=9341d501ec09487b8765e35b0fe9d821
+  Name: udtVFDs
+  Id: g=c8e4bf62b7530f51b6068c43e57c1cba
   Supertype: Structure
   StructDefinition: 
    {
-    "Name": "AB:1769_DO16:C:0",
+    "Name": "udtVFDs",
     "DataType": {
      "IdType": 2,
-     "Id": "9341d501ec09487b8765e35b0fe9d821",
+     "Id": "c8e4bf62b7530f51b6068c43e57c1cba",
      "Namespace": 32
     },
     "Fields": [{
-      "Name": "Config",
+      "Name": "stat",
       "DataType": {
-       "Id": 4
+       "IdType": 2,
+       "Id": "96b696e5ec6005cd4ea5c946d508cd91",
+       "Namespace": 32
       }
      },{
-      "Name": "ProgToFaultEn",
+      "Name": "Setup",
       "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ProgMode",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "ProgValue",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "FaultMode",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "FaultValue",
-      "DataType": {
-       "Id": 4
+       "IdType": 2,
+       "Id": "b3fb203cfcc2956c209e4c9cd93038c2",
+       "Namespace": 32
       }
      }]
    }
-  DisplayName: {"LocaleId":"","Text":"AB:1769_DO16:C:0"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: 'AB:ETHERNET_MODULE:C:0'
-  Id: g=f5233d107c07fc89e48dc1cc5645059f
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "AB:ETHERNET_MODULE:C:0",
-    "DataType": {
-     "IdType": 2,
-     "Id": "f5233d107c07fc89e48dc1cc5645059f",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "Data",
-      "DataType": {
-       "Id": 2
-      },
-      "ValueRank": "OneDimension",
-      "ArrayDimensions": [400]
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"AB:ETHERNET_MODULE:C:0"}
+  DisplayName: {"LocaleId":"","Text":"udtVFDs"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -580,18 +335,256 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: 'CHANNEL_AI_DIAG:I:0'
-  Id: g=6a34105d0cdf1bde3ea0eb194d7ee8ae
+  Name: 'AB:5000_AI4CJ:C:0'
+  Id: g=303bebc8efd8e9a16cd6cb83b158fcf8
   Supertype: Structure
   StructDefinition: 
    {
-    "Name": "CHANNEL_AI_DIAG:I:0",
+    "Name": "AB:5000_AI4CJ:C:0",
     "DataType": {
      "IdType": 2,
-     "Id": "6a34105d0cdf1bde3ea0eb194d7ee8ae",
+     "Id": "303bebc8efd8e9a16cd6cb83b158fcf8",
      "Namespace": 32
     },
     "Fields": [{
+      "Name": "CJCh00",
+      "DataType": {
+       "IdType": 2,
+       "Id": "82c0f9df71c84ede38be45bf470754ad",
+       "Namespace": 32
+      }
+     },{
+      "Name": "CJCh01",
+      "DataType": {
+       "IdType": 2,
+       "Id": "82c0f9df71c84ede38be45bf470754ad",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Ch00",
+      "DataType": {
+       "IdType": 2,
+       "Id": "cd33b4819a1b389f3cde8f0aaa612834",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Ch01",
+      "DataType": {
+       "IdType": 2,
+       "Id": "cd33b4819a1b389f3cde8f0aaa612834",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Ch02",
+      "DataType": {
+       "IdType": 2,
+       "Id": "cd33b4819a1b389f3cde8f0aaa612834",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Ch03",
+      "DataType": {
+       "IdType": 2,
+       "Id": "cd33b4819a1b389f3cde8f0aaa612834",
+       "Namespace": 32
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:5000_AI4CJ:C:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:1769_DO16:C:0'
+  Id: g=9341d501ec09487b8765e35b0fe9d821
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:1769_DO16:C:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "9341d501ec09487b8765e35b0fe9d821",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Config",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "ProgToFaultEn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgMode",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "ProgValue",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "FaultMode",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "FaultValue",
+      "DataType": {
+       "Id": 4
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:1769_DO16:C:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:5000_AI4CJ:I:0'
+  Id: g=daa07075923070e872924b2fbfb9d431
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:5000_AI4CJ:I:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "daa07075923070e872924b2fbfb9d431",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "RunMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ConnectionFaulted",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DiagnosticActive",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DiagnosticSequenceCount",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "CJCh00",
+      "DataType": {
+       "IdType": 2,
+       "Id": "275ffb351eadbb2c676eb0cffab117a0",
+       "Namespace": 32
+      }
+     },{
+      "Name": "CJCh01",
+      "DataType": {
+       "IdType": 2,
+       "Id": "275ffb351eadbb2c676eb0cffab117a0",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Ch00",
+      "DataType": {
+       "IdType": 2,
+       "Id": "6a34105d0cdf1bde3ea0eb194d7ee8ae",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Ch01",
+      "DataType": {
+       "IdType": 2,
+       "Id": "6a34105d0cdf1bde3ea0eb194d7ee8ae",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Ch02",
+      "DataType": {
+       "IdType": 2,
+       "Id": "6a34105d0cdf1bde3ea0eb194d7ee8ae",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Ch03",
+      "DataType": {
+       "IdType": 2,
+       "Id": "6a34105d0cdf1bde3ea0eb194d7ee8ae",
+       "Namespace": 32
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:5000_AI4CJ:I:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:5000_AI_CJ_Channel:C:0'
+  Id: g=82c0f9df71c84ede38be45bf470754ad
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:5000_AI_CJ_Channel:C:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "82c0f9df71c84ede38be45bf470754ad",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Disable",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Remote",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SensorOffset",
+      "DataType": {
+       "Id": 10
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:5000_AI_CJ_Channel:C:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:5000_SafetyReadback_Channel:I:0'
+  Id: g=494383a6e46e60772e7fbd6df3c4e7d4
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:5000_SafetyReadback_Channel:I:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "494383a6e46e60772e7fbd6df3c4e7d4",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Readback",
+      "DataType": {
+       "Id": 1
+      }
+     },{
       "Name": "Fault",
       "DataType": {
        "Id": 1
@@ -602,12 +595,7 @@ Children:
        "Id": 1
       }
      },{
-      "Name": "OpenWire",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "OverTemperature",
+      "Name": "ShortCircuit",
       "DataType": {
        "Id": 1
       }
@@ -617,68 +605,81 @@ Children:
        "Id": 1
       }
      },{
-      "Name": "NotANumber",
+      "Name": "Status",
       "DataType": {
        "Id": 1
-      }
-     },{
-      "Name": "Underrange",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Overrange",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "LLAlarm",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "LAlarm",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "HAlarm",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "HHAlarm",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "RateAlarm",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CalFault",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Calibrating",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Data",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "RollingTimestamp",
-      "DataType": {
-       "Id": 4
       }
      }]
    }
-  DisplayName: {"LocaleId":"","Text":"CHANNEL_AI_DIAG:I:0"}
+  DisplayName: {"LocaleId":"","Text":"AB:5000_SafetyReadback_Channel:I:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: TNI_Recipe
+  Id: g=67063970e4b97fe9c64886184d399241
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "TNI_Recipe",
+    "DataType": {
+     "IdType": 2,
+     "Id": "67063970e4b97fe9c64886184d399241",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Rec_Name",
+      "DataType": {
+       "Id": 4
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [20]
+     },{
+      "Name": "Rec_Time",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Rec_A",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Rec_B",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Rec_C",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Rec_D",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Rec_E",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Rec_F",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Rec_G",
+      "DataType": {
+       "Id": 6
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"TNI_Recipe"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -807,167 +808,25 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: udtBCmd
-  Id: g=0a59effa705db253a713705c13c68ebf
+  Name: 'CHANNEL_DO:O:0'
+  Id: g=8cbba3edd91f03856c4a35cae22be54d
   Supertype: Structure
   StructDefinition: 
    {
-    "Name": "udtBCmd",
+    "Name": "CHANNEL_DO:O:0",
     "DataType": {
      "IdType": 2,
-     "Id": "0a59effa705db253a713705c13c68ebf",
+     "Id": "8cbba3edd91f03856c4a35cae22be54d",
      "Namespace": 32
     },
     "Fields": [{
-      "Name": "hmiMode",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "Pulse_On",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Enabled",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "AutoRestart",
-      "DataType": {
-       "Id": 1
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtBCmd"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: '_0003:BCU4_53332B1B:I:0'
-  Id: g=a5fc7e26428a669653eacbc1ce675a33
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "_0003:BCU4_53332B1B:I:0",
-    "DataType": {
-     "IdType": 2,
-     "Id": "a5fc7e26428a669653eacbc1ce675a33",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "ConnectionFaulted",
-      "DataType": {
-       "Id": 1
-      }
-     },{
       "Name": "Data",
       "DataType": {
-       "Id": 2
-      },
-      "ValueRank": "OneDimension",
-      "ArrayDimensions": [25]
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"_0003:BCU4_53332B1B:I:0"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: 'AB:5000_AI4CJ:C:0'
-  Id: g=303bebc8efd8e9a16cd6cb83b158fcf8
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "AB:5000_AI4CJ:C:0",
-    "DataType": {
-     "IdType": 2,
-     "Id": "303bebc8efd8e9a16cd6cb83b158fcf8",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "CJCh00",
-      "DataType": {
-       "IdType": 2,
-       "Id": "82c0f9df71c84ede38be45bf470754ad",
-       "Namespace": 32
-      }
-     },{
-      "Name": "CJCh01",
-      "DataType": {
-       "IdType": 2,
-       "Id": "82c0f9df71c84ede38be45bf470754ad",
-       "Namespace": 32
-      }
-     },{
-      "Name": "Ch00",
-      "DataType": {
-       "IdType": 2,
-       "Id": "cd33b4819a1b389f3cde8f0aaa612834",
-       "Namespace": 32
-      }
-     },{
-      "Name": "Ch01",
-      "DataType": {
-       "IdType": 2,
-       "Id": "cd33b4819a1b389f3cde8f0aaa612834",
-       "Namespace": 32
-      }
-     },{
-      "Name": "Ch02",
-      "DataType": {
-       "IdType": 2,
-       "Id": "cd33b4819a1b389f3cde8f0aaa612834",
-       "Namespace": 32
-      }
-     },{
-      "Name": "Ch03",
-      "DataType": {
-       "IdType": 2,
-       "Id": "cd33b4819a1b389f3cde8f0aaa612834",
-       "Namespace": 32
+       "Id": 1
       }
      }]
    }
-  DisplayName: {"LocaleId":"","Text":"AB:5000_AI4CJ:C:0"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: 'AB:5000_DI_Channel:C:0'
-  Id: g=7a5fa963be5bd60f8262167d560a13b6
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "AB:5000_DI_Channel:C:0",
-    "DataType": {
-     "IdType": 2,
-     "Id": "7a5fa963be5bd60f8262167d560a13b6",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "InputOffOnFilter",
-      "DataType": {
-       "Id": 2
-      }
-     },{
-      "Name": "InputOnOffFilter",
-      "DataType": {
-       "Id": 2
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"AB:5000_DI_Channel:C:0"}
+  DisplayName: {"LocaleId":"","Text":"CHANNEL_DO:O:0"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -1031,118 +890,105 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: 'AB:5000_AI_CJ_Channel:C:0'
-  Id: g=82c0f9df71c84ede38be45bf470754ad
+  Name: 'CHANNEL_AI_DIAG:I:0'
+  Id: g=6a34105d0cdf1bde3ea0eb194d7ee8ae
   Supertype: Structure
   StructDefinition: 
    {
-    "Name": "AB:5000_AI_CJ_Channel:C:0",
+    "Name": "CHANNEL_AI_DIAG:I:0",
     "DataType": {
      "IdType": 2,
-     "Id": "82c0f9df71c84ede38be45bf470754ad",
+     "Id": "6a34105d0cdf1bde3ea0eb194d7ee8ae",
      "Namespace": 32
     },
     "Fields": [{
-      "Name": "Disable",
+      "Name": "Fault",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "Remote",
+      "Name": "Uncertain",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "SensorOffset",
+      "Name": "OpenWire",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OverTemperature",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FieldPowerOff",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "NotANumber",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Underrange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Overrange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "LLAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "LAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "HAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "HHAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "RateAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CalFault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Calibrating",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Data",
       "DataType": {
        "Id": 10
       }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"AB:5000_AI_CJ_Channel:C:0"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: 'AB:5000_AI4CJ:I:0'
-  Id: g=daa07075923070e872924b2fbfb9d431
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "AB:5000_AI4CJ:I:0",
-    "DataType": {
-     "IdType": 2,
-     "Id": "daa07075923070e872924b2fbfb9d431",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "RunMode",
-      "DataType": {
-       "Id": 1
-      }
      },{
-      "Name": "ConnectionFaulted",
+      "Name": "RollingTimestamp",
       "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "DiagnosticActive",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "DiagnosticSequenceCount",
-      "DataType": {
-       "Id": 2
-      }
-     },{
-      "Name": "CJCh00",
-      "DataType": {
-       "IdType": 2,
-       "Id": "275ffb351eadbb2c676eb0cffab117a0",
-       "Namespace": 32
-      }
-     },{
-      "Name": "CJCh01",
-      "DataType": {
-       "IdType": 2,
-       "Id": "275ffb351eadbb2c676eb0cffab117a0",
-       "Namespace": 32
-      }
-     },{
-      "Name": "Ch00",
-      "DataType": {
-       "IdType": 2,
-       "Id": "6a34105d0cdf1bde3ea0eb194d7ee8ae",
-       "Namespace": 32
-      }
-     },{
-      "Name": "Ch01",
-      "DataType": {
-       "IdType": 2,
-       "Id": "6a34105d0cdf1bde3ea0eb194d7ee8ae",
-       "Namespace": 32
-      }
-     },{
-      "Name": "Ch02",
-      "DataType": {
-       "IdType": 2,
-       "Id": "6a34105d0cdf1bde3ea0eb194d7ee8ae",
-       "Namespace": 32
-      }
-     },{
-      "Name": "Ch03",
-      "DataType": {
-       "IdType": 2,
-       "Id": "6a34105d0cdf1bde3ea0eb194d7ee8ae",
-       "Namespace": 32
+       "Id": 4
       }
      }]
    }
-  DisplayName: {"LocaleId":"","Text":"AB:5000_AI4CJ:I:0"}
+  DisplayName: {"LocaleId":"","Text":"CHANNEL_AI_DIAG:I:0"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -1220,6 +1066,107 @@ Children:
      }]
    }
   DisplayName: {"LocaleId":"","Text":"AB:ETHERNET_MODULE_INT_16Bytes:I:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: '_0003:BCU4_31B4E077:C:0'
+  Id: g=5a472d1a3d7f88f5b06b67167f8cea7f
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "_0003:BCU4_31B4E077:C:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "5a472d1a3d7f88f5b06b67167f8cea7f",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Device_Type",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Slot1",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Slot2",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Slot3",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Slot4",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Slot5",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Slot6",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Slot7",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Slot8",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Slot9",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Slot10",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Slot_Empty1",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Slot_Empty2",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Slot_Empty3",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Slot_Empty4",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Slot_Empty5",
+      "DataType": {
+       "Id": 5
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"_0003:BCU4_31B4E077:C:0"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -1502,34 +1449,61 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: udtBCU
-  Id: g=5f13c4a60233d6941f9619213f63efad
+  Name: udtQTConveyor
+  Id: g=f63755e9b2e069b0fb41f204b9a3fe64
   Supertype: Structure
   StructDefinition: 
    {
-    "Name": "udtBCU",
+    "Name": "udtQTConveyor",
     "DataType": {
      "IdType": 2,
-     "Id": "5f13c4a60233d6941f9619213f63efad",
+     "Id": "f63755e9b2e069b0fb41f204b9a3fe64",
      "Namespace": 32
     },
     "Fields": [{
-      "Name": "cmd",
+      "Name": "tmrCreepOn",
       "DataType": {
        "IdType": 2,
-       "Id": "d56b568dbf868c9614b77923bf7c548b",
+       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
        "Namespace": 32
       }
      },{
-      "Name": "stat",
+      "Name": "tmrCreepOff",
       "DataType": {
        "IdType": 2,
-       "Id": "b387836a7a61e69838b5043fe2fa4498",
+       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
        "Namespace": 32
+      }
+     },{
+      "Name": "tmrCreepMode",
+      "DataType": {
+       "IdType": 2,
+       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
+       "Namespace": 32
+      }
+     },{
+      "Name": "InPos_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "EN",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Creeping",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ManualMove",
+      "DataType": {
+       "Id": 1
       }
      }]
    }
-  DisplayName: {"LocaleId":"","Text":"udtBCU"}
+  DisplayName: {"LocaleId":"","Text":"udtQTConveyor"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -1537,50 +1511,73 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: 'AB:5000_SafetyReadback_Channel:I:0'
-  Id: g=494383a6e46e60772e7fbd6df3c4e7d4
+  Name: udtBCmd
+  Id: g=0a59effa705db253a713705c13c68ebf
   Supertype: Structure
   StructDefinition: 
    {
-    "Name": "AB:5000_SafetyReadback_Channel:I:0",
+    "Name": "udtBCmd",
     "DataType": {
      "IdType": 2,
-     "Id": "494383a6e46e60772e7fbd6df3c4e7d4",
+     "Id": "0a59effa705db253a713705c13c68ebf",
      "Namespace": 32
     },
     "Fields": [{
-      "Name": "Readback",
+      "Name": "hmiMode",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Pulse_On",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "Fault",
+      "Name": "Enabled",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "Uncertain",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ShortCircuit",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "FieldPowerOff",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Status",
+      "Name": "AutoRestart",
       "DataType": {
        "Id": 1
       }
      }]
    }
-  DisplayName: {"LocaleId":"","Text":"AB:5000_SafetyReadback_Channel:I:0"}
+  DisplayName: {"LocaleId":"","Text":"udtBCmd"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: '_0015:935700_001_90D03083:I:0'
+  Id: g=518da79dfae9c594f5d71d70f717e503
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "_0015:935700_001_90D03083:I:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "518da79dfae9c594f5d71d70f717e503",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "ConnectionFaulted",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Data",
+      "DataType": {
+       "Id": 2
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [446]
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"_0015:935700_001_90D03083:I:0"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -1762,78 +1759,25 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: 'CHANNEL_DO:O:0'
-  Id: g=8cbba3edd91f03856c4a35cae22be54d
+  Name: 'AB:1769_DO16:O:0'
+  Id: g=8beddccac5f815d9e7ba1324a6d32881
   Supertype: Structure
   StructDefinition: 
    {
-    "Name": "CHANNEL_DO:O:0",
+    "Name": "AB:1769_DO16:O:0",
     "DataType": {
      "IdType": 2,
-     "Id": "8cbba3edd91f03856c4a35cae22be54d",
+     "Id": "8beddccac5f815d9e7ba1324a6d32881",
      "Namespace": 32
     },
     "Fields": [{
       "Name": "Data",
       "DataType": {
-       "Id": 1
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"CHANNEL_DO:O:0"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: udtBarLoader
-  Id: g=ba4902d36d48e74cc2710845d3a40c25
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "udtBarLoader",
-    "DataType": {
-     "IdType": 2,
-     "Id": "ba4902d36d48e74cc2710845d3a40c25",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "OK",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Flt",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "BarAtConveyor",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "BarReq",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Empty",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "MsgData",
-      "DataType": {
        "Id": 4
-      },
-      "ValueRank": "OneDimension",
-      "ArrayDimensions": [10]
+      }
      }]
    }
-  DisplayName: {"LocaleId":"","Text":"udtBarLoader"}
+  DisplayName: {"LocaleId":"","Text":"AB:1769_DO16:O:0"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -2035,6 +1979,41 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
+  Name: udtBCU
+  Id: g=5f13c4a60233d6941f9619213f63efad
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtBCU",
+    "DataType": {
+     "IdType": 2,
+     "Id": "5f13c4a60233d6941f9619213f63efad",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "cmd",
+      "DataType": {
+       "IdType": 2,
+       "Id": "d56b568dbf868c9614b77923bf7c548b",
+       "Namespace": 32
+      }
+     },{
+      "Name": "stat",
+      "DataType": {
+       "IdType": 2,
+       "Id": "b387836a7a61e69838b5043fe2fa4498",
+       "Namespace": 32
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtBCU"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
   Name: 'AB:5000_DO16_Diag:I:0'
   Id: g=8d395ef4ebe10dd50228acca5a9aa72a
   Supertype: Structure
@@ -2227,6 +2206,487 @@ Children:
      }]
    }
   DisplayName: {"LocaleId":"","Text":"CHANNEL_DO_DIAG:I:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:1769_IT6:C:0'
+  Id: g=5731945dfda13dd152fe031a7ff1be1d
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:1769_IT6:C:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "5731945dfda13dd152fe031a7ff1be1d",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Ch0Config",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch0Filter_0",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0Filter_1",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0Filter_2",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0OpenWire_5",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0OpenWire_6",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0TempMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0SensorType_8",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0SensorType_9",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0SensorType_10",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0SensorType_11",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0DataFormat_12",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0DataFormat_13",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0DataFormat_14",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0En",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1Config",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch1Filter_0",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1Filter_1",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1Filter_2",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1OpenWire_5",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1OpenWire_6",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1TempMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1SensorType_8",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1SensorType_9",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1SensorType_10",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1SensorType_11",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1DataFormat_12",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1DataFormat_13",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1DataFormat_14",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1En",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2Config",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch2Filter_0",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2Filter_1",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2Filter_2",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2OpenWire_5",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2OpenWire_6",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2TempMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2SensorType_8",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2SensorType_9",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2SensorType_10",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2SensorType_11",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2DataFormat_12",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2DataFormat_13",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2DataFormat_14",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2En",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3Config",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch3Filter_0",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3Filter_1",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3Filter_2",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3OpenWire_5",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3OpenWire_6",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3TempMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3SensorType_8",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3SensorType_9",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3SensorType_10",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3SensorType_11",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3DataFormat_12",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3DataFormat_13",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3DataFormat_14",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3En",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4Config",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch4Filter_0",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4Filter_1",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4Filter_2",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4OpenWire_5",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4OpenWire_6",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4TempMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4SensorType_8",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4SensorType_9",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4SensorType_10",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4SensorType_11",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4DataFormat_12",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4DataFormat_13",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4DataFormat_14",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4En",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5Config",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch5Filter_0",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5Filter_1",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5Filter_2",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5OpenWire_5",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5OpenWire_6",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5TempMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5SensorType_8",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5SensorType_9",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5SensorType_10",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5SensorType_11",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5DataFormat_12",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5DataFormat_13",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5DataFormat_14",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5En",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ModuleConfig",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "DisableCyclicCal",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:1769_IT6:C:0"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -2500,6 +2960,1290 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
+  Name: udtQTPyro
+  Id: g=4caf2c1809069e40049e2ce3c1786be7
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtQTPyro",
+    "DataType": {
+     "IdType": 2,
+     "Id": "4caf2c1809069e40049e2ce3c1786be7",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "tmrGate",
+      "DataType": {
+       "IdType": 2,
+       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
+       "Namespace": 32
+      }
+     },{
+      "Name": "DispVel",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "TravelTime",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "TravelTime_Man",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "CalcFreq",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "FreqIn",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "TiltExtended_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ready_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "TraySol_o",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "TiltExtended_Latch",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "LoadCycle",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "PTT_Man",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtQTPyro"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: '_0003:BCU4_7CE0A29D:O:0'
+  Id: g=103ba481c6351ba93cb2feb77db45431
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "_0003:BCU4_7CE0A29D:O:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "103ba481c6351ba93cb2feb77db45431",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Data",
+      "DataType": {
+       "Id": 2
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [2]
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"_0003:BCU4_7CE0A29D:O:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'CHANNEL_DI:I:0'
+  Id: g=c77c9369d7095bb4baad5cc8a3c227e5
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "CHANNEL_DI:I:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Data",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Fault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Uncertain",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"CHANNEL_DI:I:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udtBCUstat
+  Id: g=b387836a7a61e69838b5043fe2fa4498
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtBCUstat",
+    "DataType": {
+     "IdType": 2,
+     "Id": "b387836a7a61e69838b5043fe2fa4498",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "B1On",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "B2On",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SysFault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FaultLockOut",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SafetyShutdown",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Warning",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "PowerOn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ManualEN",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resrv00",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resrv01",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "AirOn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "PurgeON",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "HtON",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ready",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "B1Flame",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "B2Flame",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "MenoxON",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resrv11",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resrv12",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resrv13",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resrv14",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resrv15",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resrv16",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resrv17",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "B1RAWFS",
+      "DataType": {
+       "Id": 3
+      }
+     },{
+      "Name": "B2RAWFS",
+      "DataType": {
+       "Id": 3
+      }
+     },{
+      "Name": "StatusCode",
+      "DataType": {
+       "Id": 3
+      }
+     },{
+      "Name": "FaultSignals",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "WarnSignals",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "RemTimers",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "DevTemp",
+      "DataType": {
+       "Id": 5
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtBCUstat"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:5000_DI_Channel:C:0'
+  Id: g=7a5fa963be5bd60f8262167d560a13b6
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:5000_DI_Channel:C:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "7a5fa963be5bd60f8262167d560a13b6",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "InputOffOnFilter",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "InputOnOffFilter",
+      "DataType": {
+       "Id": 2
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:5000_DI_Channel:C:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:5000_DI16:I:0'
+  Id: g=f6104a5d93a2b13f24931aa894e10204
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:5000_DI16:I:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "f6104a5d93a2b13f24931aa894e10204",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "RunMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ConnectionFaulted",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DiagnosticActive",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DiagnosticSequenceCount",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Pt00",
+      "DataType": {
+       "IdType": 2,
+       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Pt01",
+      "DataType": {
+       "IdType": 2,
+       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Pt02",
+      "DataType": {
+       "IdType": 2,
+       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Pt03",
+      "DataType": {
+       "IdType": 2,
+       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Pt04",
+      "DataType": {
+       "IdType": 2,
+       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Pt05",
+      "DataType": {
+       "IdType": 2,
+       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Pt06",
+      "DataType": {
+       "IdType": 2,
+       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Pt07",
+      "DataType": {
+       "IdType": 2,
+       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Pt08",
+      "DataType": {
+       "IdType": 2,
+       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Pt09",
+      "DataType": {
+       "IdType": 2,
+       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Pt10",
+      "DataType": {
+       "IdType": 2,
+       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Pt11",
+      "DataType": {
+       "IdType": 2,
+       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Pt12",
+      "DataType": {
+       "IdType": 2,
+       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Pt13",
+      "DataType": {
+       "IdType": 2,
+       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Pt14",
+      "DataType": {
+       "IdType": 2,
+       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Pt15",
+      "DataType": {
+       "IdType": 2,
+       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
+       "Namespace": 32
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:5000_DI16:I:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:PowerFlex525V_E_C21CEC2E:I:0'
+  Id: g=344254ee9c8da416af47d99b0932990e
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:PowerFlex525V_E_C21CEC2E:I:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "344254ee9c8da416af47d99b0932990e",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "DriveStatus",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ready",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Active",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CommandDir",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ActualDir",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Accelerating",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Decelerating",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Faulted",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "AtReference",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CommFreqCnt",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CommLogicCnt",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ParmsLocked",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DigIn1Active",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DigIn2Active",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DigIn3Active",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DigIn4Active",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OutputFreq",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Fault1Code",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Fault2Code",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Fault3Code",
+      "DataType": {
+       "Id": 4
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:PowerFlex525V_E_C21CEC2E:I:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: '_0015:935700_001_9E8B7B4E:O:0'
+  Id: g=88e0d45bbaad617390fb4e61b8105e01
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "_0015:935700_001_9E8B7B4E:O:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "88e0d45bbaad617390fb4e61b8105e01",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Data",
+      "DataType": {
+       "Id": 2
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [260]
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"_0015:935700_001_9E8B7B4E:O:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udtBCUcmd
+  Id: g=d56b568dbf868c9614b77923bf7c548b
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtBCUcmd",
+    "DataType": {
+     "IdType": 2,
+     "Id": "d56b568dbf868c9614b77923bf7c548b",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Reset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Start1",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ExtAirEN",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "PurgeEN",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Start2",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "MenoxEN",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resrv06",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resrv07",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "AuxGas",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OptOut",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "_2ndCool",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resrv13",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resrv14",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resrv15",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resrv16",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resrv17",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtBCUcmd"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udtFFault
+  Id: g=7ae0f51a39003b2ef87ca25c6a723c36
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtFFault",
+    "DataType": {
+     "IdType": 2,
+     "Id": "7ae0f51a39003b2ef87ca25c6a723c36",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Shutdown",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Warning",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "AllBurnersOff",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "AllBurnersDIS",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "AllBurnersFlt",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "StatusCode",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "TCZ1C",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "TCZ2C",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "TCZ3C",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "TCZ4C",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtFFault"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: '_0003:BCU4_53332B1B:I:0'
+  Id: g=a5fc7e26428a669653eacbc1ce675a33
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "_0003:BCU4_53332B1B:I:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "a5fc7e26428a669653eacbc1ce675a33",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "ConnectionFaulted",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Data",
+      "DataType": {
+       "Id": 2
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [25]
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"_0003:BCU4_53332B1B:I:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udtQTLights
+  Id: g=5ddddc8e65b1e085307c08dbd652f43b
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtQTLights",
+    "DataType": {
+     "IdType": 2,
+     "Id": "5ddddc8e65b1e085307c08dbd652f43b",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Test_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OilLow_o",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "HeaterOn_o",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ChillerOn_o",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SludgeOn_o",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SludgeFull_o",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "HeaterFlt_o",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Fault_o",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Green_o",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Amber_o",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Red_o",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "White_o",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "MemReset_o",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OilTemp_o",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ready4Spring_o",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "NoFlow_o",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtQTLights"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: '_002D:002B_E360_A803FEF6:I:0'
+  Id: g=e7196a6b01afec3ca687f5cb1ae5c359
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "_002D:002B_E360_A803FEF6:I:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "e7196a6b01afec3ca687f5cb1ae5c359",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "ConnectionFaulted",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Data",
+      "DataType": {
+       "Id": 4
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [16]
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"_002D:002B_E360_A803FEF6:I:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: ALARM_DIGITAL
+  Id: g=a166f1055c0aaec84063e7cbd1f5281a
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "ALARM_DIGITAL",
+    "DataType": {
+     "IdType": 2,
+     "Id": "a166f1055c0aaec84063e7cbd1f5281a",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "EnableIn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "In",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "InFault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Condition",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "AckRequired",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Latched",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgAck",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OperAck",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgReset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OperReset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgSuppress",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OperSuppress",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgUnsuppress",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OperUnsuppress",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OperShelve",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgUnshelve",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OperUnshelve",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgDisable",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OperDisable",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgEnable",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OperEnable",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "AlarmCountReset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "UseProgTime",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgTime",
+      "DataType": {
+       "Id": 8
+      }
+     },{
+      "Name": "Severity",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "MinDurationPRE",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "ShelveDuration",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "MaxShelveDuration",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "EnableOut",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "InAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Acked",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "InAlarmUnack",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Suppressed",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Shelved",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Disabled",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Commissioned",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "MinDurationACC",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "AlarmCount",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "InAlarmTime",
+      "DataType": {
+       "Id": 8
+      }
+     },{
+      "Name": "AckTime",
+      "DataType": {
+       "Id": 8
+      }
+     },{
+      "Name": "RetToNormalTime",
+      "DataType": {
+       "Id": 8
+      }
+     },{
+      "Name": "AlarmCountResetTime",
+      "DataType": {
+       "Id": 8
+      }
+     },{
+      "Name": "ShelveTime",
+      "DataType": {
+       "Id": 8
+      }
+     },{
+      "Name": "UnshelveTime",
+      "DataType": {
+       "Id": 8
+      }
+     },{
+      "Name": "Status",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "InstructFault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "InFaulted",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SeverityInv",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"ALARM_DIGITAL"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: '_002D:002B_E360_23BA2C07:O:0'
+  Id: g=38c76f912a4d318c5c46ef56d4113b8f
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "_002D:002B_E360_23BA2C07:O:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "38c76f912a4d318c5c46ef56d4113b8f",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Data",
+      "DataType": {
+       "Id": 4
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [7]
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"_002D:002B_E360_23BA2C07:O:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
   Name: MESSAGE
   Id: g=1783d9085359cc0548de7c6e7acae263
   Supertype: Structure
@@ -2671,80 +4415,27 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: udtVFDSetup
-  Id: g=b3fb203cfcc2956c209e4c9cd93038c2
+  Name: 'AB:ETHERNET_MODULE:C:0'
+  Id: g=f5233d107c07fc89e48dc1cc5645059f
   Supertype: Structure
   StructDefinition: 
    {
-    "Name": "udtVFDSetup",
+    "Name": "AB:ETHERNET_MODULE:C:0",
     "DataType": {
      "IdType": 2,
-     "Id": "b3fb203cfcc2956c209e4c9cd93038c2",
+     "Id": "f5233d107c07fc89e48dc1cc5645059f",
      "Namespace": 32
     },
     "Fields": [{
-      "Name": "Accel",
+      "Name": "Data",
       "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "Decel",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "Freq",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "JogSpeed",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "Speed",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "ShearPin",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "Mult",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "JogLimit",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Dir",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Start",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "JogFwd",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "JogRev",
-      "DataType": {
-       "Id": 1
-      }
+       "Id": 2
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [400]
      }]
    }
-  DisplayName: {"LocaleId":"","Text":"udtVFDSetup"}
+  DisplayName: {"LocaleId":"","Text":"AB:ETHERNET_MODULE:C:0"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -2752,438 +4443,343 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: 'AB:5000_DI16:I:0'
-  Id: g=f6104a5d93a2b13f24931aa894e10204
+  Name: udtPyroPS
+  Id: g=7be64bf96fcce454d398a0e1f2955da4
   Supertype: Structure
   StructDefinition: 
    {
-    "Name": "AB:5000_DI16:I:0",
+    "Name": "udtPyroPS",
     "DataType": {
      "IdType": 2,
-     "Id": "f6104a5d93a2b13f24931aa894e10204",
+     "Id": "7be64bf96fcce454d398a0e1f2955da4",
      "Namespace": 32
     },
     "Fields": [{
-      "Name": "RunMode",
+      "Name": "LGPS",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "ConnectionFaulted",
+      "Name": "HGPS",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "DiagnosticActive",
+      "Name": "CAPS",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "DiagnosticSequenceCount",
+      "Name": "PPos_H",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "PPos_C",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "LOPos",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtPyroPS"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:1769_DI16:I:0'
+  Id: g=d36308883109f53c766821fcd3f536e0
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:1769_DI16:I:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "d36308883109f53c766821fcd3f536e0",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Fault",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Data",
+      "DataType": {
+       "Id": 4
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:1769_DI16:I:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:1769_DO16:I:0'
+  Id: g=d64d2af33944566889333c85cc394fed
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:1769_DO16:I:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "d64d2af33944566889333c85cc394fed",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Fault",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "ReadBack",
+      "DataType": {
+       "Id": 4
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:1769_DO16:I:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:1769_IT6:I:0'
+  Id: g=c1b8ca4d592e7ae8fb50e6321c0d5363
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:1769_IT6:I:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "c1b8ca4d592e7ae8fb50e6321c0d5363",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Fault",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Ch0Data",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch1Data",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch2Data",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch3Data",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch4Data",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch5Data",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Status",
       "DataType": {
        "Id": 2
       }
      },{
-      "Name": "Pt00",
+      "Name": "Ch0Status",
       "DataType": {
-       "IdType": 2,
-       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
-       "Namespace": 32
+       "Id": 1
       }
      },{
-      "Name": "Pt01",
+      "Name": "Ch1Status",
       "DataType": {
-       "IdType": 2,
-       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
-       "Namespace": 32
+       "Id": 1
       }
      },{
-      "Name": "Pt02",
+      "Name": "Ch2Status",
       "DataType": {
-       "IdType": 2,
-       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
-       "Namespace": 32
+       "Id": 1
       }
      },{
-      "Name": "Pt03",
+      "Name": "Ch3Status",
       "DataType": {
-       "IdType": 2,
-       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
-       "Namespace": 32
+       "Id": 1
       }
      },{
-      "Name": "Pt04",
+      "Name": "Ch4Status",
       "DataType": {
-       "IdType": 2,
-       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
-       "Namespace": 32
+       "Id": 1
       }
      },{
-      "Name": "Pt05",
+      "Name": "Ch5Status",
       "DataType": {
-       "IdType": 2,
-       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
-       "Namespace": 32
+       "Id": 1
       }
      },{
-      "Name": "Pt06",
+      "Name": "CJ0Status",
       "DataType": {
-       "IdType": 2,
-       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
-       "Namespace": 32
+       "Id": 1
       }
      },{
-      "Name": "Pt07",
+      "Name": "CJ1Status",
       "DataType": {
-       "IdType": 2,
-       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
-       "Namespace": 32
+       "Id": 1
       }
      },{
-      "Name": "Pt08",
+      "Name": "OpenWire",
       "DataType": {
-       "IdType": 2,
-       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
-       "Namespace": 32
+       "Id": 2
       }
      },{
-      "Name": "Pt09",
+      "Name": "Ch0OpenWire",
       "DataType": {
-       "IdType": 2,
-       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
-       "Namespace": 32
+       "Id": 1
       }
      },{
-      "Name": "Pt10",
+      "Name": "Ch1OpenWire",
       "DataType": {
-       "IdType": 2,
-       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
-       "Namespace": 32
+       "Id": 1
       }
      },{
-      "Name": "Pt11",
+      "Name": "Ch2OpenWire",
       "DataType": {
-       "IdType": 2,
-       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
-       "Namespace": 32
+       "Id": 1
       }
      },{
-      "Name": "Pt12",
+      "Name": "Ch3OpenWire",
       "DataType": {
-       "IdType": 2,
-       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
-       "Namespace": 32
+       "Id": 1
       }
      },{
-      "Name": "Pt13",
+      "Name": "Ch4OpenWire",
       "DataType": {
-       "IdType": 2,
-       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
-       "Namespace": 32
+       "Id": 1
       }
      },{
-      "Name": "Pt14",
+      "Name": "Ch5OpenWire",
       "DataType": {
-       "IdType": 2,
-       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
-       "Namespace": 32
+       "Id": 1
       }
      },{
-      "Name": "Pt15",
+      "Name": "CJ0OpenWire",
       "DataType": {
-       "IdType": 2,
-       "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
-       "Namespace": 32
+       "Id": 1
+      }
+     },{
+      "Name": "CJ1OpenWire",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "RangeFlag",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "CJ1OverRange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CJ1UnderRange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CJ0OverRange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CJ0UnderRange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5OverRange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5UnderRange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4OverRange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4UnderRange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3OverRange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3UnderRange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2OverRange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2UnderRange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1OverRange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1UnderRange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0OverRange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0UnderRange",
+      "DataType": {
+       "Id": 1
       }
      }]
    }
-  DisplayName: {"LocaleId":"","Text":"AB:5000_DI16:I:0"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: 'CHANNEL_DI:I:0'
-  Id: g=c77c9369d7095bb4baad5cc8a3c227e5
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "CHANNEL_DI:I:0",
-    "DataType": {
-     "IdType": 2,
-     "Id": "c77c9369d7095bb4baad5cc8a3c227e5",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "Data",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Fault",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Uncertain",
-      "DataType": {
-       "Id": 1
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"CHANNEL_DI:I:0"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: '_002D:002B_E360_23BA2C07:O:0'
-  Id: g=38c76f912a4d318c5c46ef56d4113b8f
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "_002D:002B_E360_23BA2C07:O:0",
-    "DataType": {
-     "IdType": 2,
-     "Id": "38c76f912a4d318c5c46ef56d4113b8f",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "Data",
-      "DataType": {
-       "Id": 4
-      },
-      "ValueRank": "OneDimension",
-      "ArrayDimensions": [7]
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"_002D:002B_E360_23BA2C07:O:0"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: 'AB:PowerFlex525V_E_C21CEC2E:I:0'
-  Id: g=344254ee9c8da416af47d99b0932990e
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "AB:PowerFlex525V_E_C21CEC2E:I:0",
-    "DataType": {
-     "IdType": 2,
-     "Id": "344254ee9c8da416af47d99b0932990e",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "DriveStatus",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Ready",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Active",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CommandDir",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ActualDir",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Accelerating",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Decelerating",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Faulted",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "AtReference",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CommFreqCnt",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CommLogicCnt",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ParmsLocked",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "DigIn1Active",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "DigIn2Active",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "DigIn3Active",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "DigIn4Active",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "OutputFreq",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Fault1Code",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Fault2Code",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Fault3Code",
-      "DataType": {
-       "Id": 4
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"AB:PowerFlex525V_E_C21CEC2E:I:0"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: '_0003:BCU4_31B4E077:C:0'
-  Id: g=5a472d1a3d7f88f5b06b67167f8cea7f
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "_0003:BCU4_31B4E077:C:0",
-    "DataType": {
-     "IdType": 2,
-     "Id": "5a472d1a3d7f88f5b06b67167f8cea7f",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "Device_Type",
-      "DataType": {
-       "Id": 5
-      }
-     },{
-      "Name": "Slot1",
-      "DataType": {
-       "Id": 5
-      }
-     },{
-      "Name": "Slot2",
-      "DataType": {
-       "Id": 5
-      }
-     },{
-      "Name": "Slot3",
-      "DataType": {
-       "Id": 5
-      }
-     },{
-      "Name": "Slot4",
-      "DataType": {
-       "Id": 5
-      }
-     },{
-      "Name": "Slot5",
-      "DataType": {
-       "Id": 5
-      }
-     },{
-      "Name": "Slot6",
-      "DataType": {
-       "Id": 5
-      }
-     },{
-      "Name": "Slot7",
-      "DataType": {
-       "Id": 5
-      }
-     },{
-      "Name": "Slot8",
-      "DataType": {
-       "Id": 5
-      }
-     },{
-      "Name": "Slot9",
-      "DataType": {
-       "Id": 5
-      }
-     },{
-      "Name": "Slot10",
-      "DataType": {
-       "Id": 5
-      }
-     },{
-      "Name": "Slot_Empty1",
-      "DataType": {
-       "Id": 5
-      }
-     },{
-      "Name": "Slot_Empty2",
-      "DataType": {
-       "Id": 5
-      }
-     },{
-      "Name": "Slot_Empty3",
-      "DataType": {
-       "Id": 5
-      }
-     },{
-      "Name": "Slot_Empty4",
-      "DataType": {
-       "Id": 5
-      }
-     },{
-      "Name": "Slot_Empty5",
-      "DataType": {
-       "Id": 5
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"_0003:BCU4_31B4E077:C:0"}
+  DisplayName: {"LocaleId":"","Text":"AB:1769_IT6:I:0"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -4472,95 +6068,66 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: udtVFDs
-  Id: g=c8e4bf62b7530f51b6068c43e57c1cba
+  Name: udtWBFaults
+  Id: g=b56d7b8d3a0edc9b87e289b661502d54
   Supertype: Structure
   StructDefinition: 
    {
-    "Name": "udtVFDs",
+    "Name": "udtWBFaults",
     "DataType": {
      "IdType": 2,
-     "Id": "c8e4bf62b7530f51b6068c43e57c1cba",
+     "Id": "b56d7b8d3a0edc9b87e289b661502d54",
      "Namespace": 32
     },
     "Fields": [{
-      "Name": "stat",
-      "DataType": {
-       "IdType": 2,
-       "Id": "96b696e5ec6005cd4ea5c946d508cd91",
-       "Namespace": 32
-      }
-     },{
-      "Name": "Setup",
-      "DataType": {
-       "IdType": 2,
-       "Id": "b3fb203cfcc2956c209e4c9cd93038c2",
-       "Namespace": 32
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtVFDs"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: '_0003:BCU4_7CE0A29D:O:0'
-  Id: g=103ba481c6351ba93cb2feb77db45431
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "_0003:BCU4_7CE0A29D:O:0",
-    "DataType": {
-     "IdType": 2,
-     "Id": "103ba481c6351ba93cb2feb77db45431",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "Data",
-      "DataType": {
-       "Id": 2
-      },
-      "ValueRank": "OneDimension",
-      "ArrayDimensions": [2]
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"_0003:BCU4_7CE0A29D:O:0"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: '_002D:002B_E360_A803FEF6:I:0'
-  Id: g=e7196a6b01afec3ca687f5cb1ae5c359
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "_002D:002B_E360_A803FEF6:I:0",
-    "DataType": {
-     "IdType": 2,
-     "Id": "e7196a6b01afec3ca687f5cb1ae5c359",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "ConnectionFaulted",
+      "Name": "New",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "Data",
+      "Name": "HydPlant",
       "DataType": {
-       "Id": 4
-      },
-      "ValueRank": "OneDimension",
-      "ArrayDimensions": [16]
+       "Id": 1
+      }
      }]
    }
-  DisplayName: {"LocaleId":"","Text":"_002D:002B_E360_A803FEF6:I:0"}
+  DisplayName: {"LocaleId":"","Text":"udtWBFaults"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udtAutoStartDay
+  Id: g=5eb00c10b806a8cd9e878bfb66975fee
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtAutoStartDay",
+    "DataType": {
+     "IdType": 2,
+     "Id": "5eb00c10b806a8cd9e878bfb66975fee",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Hour",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Minute",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "En",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtAutoStartDay"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -4636,1215 +6203,52 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: ALARM_DIGITAL
-  Id: g=a166f1055c0aaec84063e7cbd1f5281a
+  Name: udtBarLoader
+  Id: g=ba4902d36d48e74cc2710845d3a40c25
   Supertype: Structure
   StructDefinition: 
    {
-    "Name": "ALARM_DIGITAL",
+    "Name": "udtBarLoader",
     "DataType": {
      "IdType": 2,
-     "Id": "a166f1055c0aaec84063e7cbd1f5281a",
+     "Id": "ba4902d36d48e74cc2710845d3a40c25",
      "Namespace": 32
     },
     "Fields": [{
-      "Name": "EnableIn",
+      "Name": "OK",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "In",
+      "Name": "Flt",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "InFault",
+      "Name": "BarAtConveyor",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "Condition",
+      "Name": "BarReq",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "AckRequired",
+      "Name": "Empty",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "Latched",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ProgAck",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "OperAck",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ProgReset",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "OperReset",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ProgSuppress",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "OperSuppress",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ProgUnsuppress",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "OperUnsuppress",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "OperShelve",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ProgUnshelve",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "OperUnshelve",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ProgDisable",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "OperDisable",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ProgEnable",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "OperEnable",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "AlarmCountReset",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "UseProgTime",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ProgTime",
-      "DataType": {
-       "Id": 8
-      }
-     },{
-      "Name": "Severity",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "MinDurationPRE",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "ShelveDuration",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "MaxShelveDuration",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "EnableOut",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "InAlarm",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Acked",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "InAlarmUnack",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Suppressed",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Shelved",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Disabled",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Commissioned",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "MinDurationACC",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "AlarmCount",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "InAlarmTime",
-      "DataType": {
-       "Id": 8
-      }
-     },{
-      "Name": "AckTime",
-      "DataType": {
-       "Id": 8
-      }
-     },{
-      "Name": "RetToNormalTime",
-      "DataType": {
-       "Id": 8
-      }
-     },{
-      "Name": "AlarmCountResetTime",
-      "DataType": {
-       "Id": 8
-      }
-     },{
-      "Name": "ShelveTime",
-      "DataType": {
-       "Id": 8
-      }
-     },{
-      "Name": "UnshelveTime",
-      "DataType": {
-       "Id": 8
-      }
-     },{
-      "Name": "Status",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "InstructFault",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "InFaulted",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "SeverityInv",
-      "DataType": {
-       "Id": 1
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"ALARM_DIGITAL"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: udtBlower
-  Id: g=54c5551112b223be470a0ab7f3faf051
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "udtBlower",
-    "DataType": {
-     "IdType": 2,
-     "Id": "54c5551112b223be470a0ab7f3faf051",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "VFD",
-      "DataType": {
-       "IdType": 2,
-       "Id": "c8e4bf62b7530f51b6068c43e57c1cba",
-       "Namespace": 32
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtBlower"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: 'AB:1769_IT6:I:0'
-  Id: g=c1b8ca4d592e7ae8fb50e6321c0d5363
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "AB:1769_IT6:I:0",
-    "DataType": {
-     "IdType": 2,
-     "Id": "c1b8ca4d592e7ae8fb50e6321c0d5363",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "Fault",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "Ch0Data",
+      "Name": "MsgData",
       "DataType": {
        "Id": 4
-      }
-     },{
-      "Name": "Ch1Data",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Ch2Data",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Ch3Data",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Ch4Data",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Ch5Data",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Status",
-      "DataType": {
-       "Id": 2
-      }
-     },{
-      "Name": "Ch0Status",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch1Status",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch2Status",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch3Status",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch4Status",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch5Status",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CJ0Status",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CJ1Status",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "OpenWire",
-      "DataType": {
-       "Id": 2
-      }
-     },{
-      "Name": "Ch0OpenWire",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch1OpenWire",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch2OpenWire",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch3OpenWire",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch4OpenWire",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch5OpenWire",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CJ0OpenWire",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CJ1OpenWire",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "RangeFlag",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "CJ1OverRange",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CJ1UnderRange",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CJ0OverRange",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CJ0UnderRange",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch5OverRange",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch5UnderRange",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch4OverRange",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch4UnderRange",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch3OverRange",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch3UnderRange",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch2OverRange",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch2UnderRange",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch1OverRange",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch1UnderRange",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch0OverRange",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch0UnderRange",
-      "DataType": {
-       "Id": 1
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"AB:1769_IT6:I:0"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: udtBCU56xcmd
-  Id: g=5927bd74f01a3e73fa6ba9fbbdf7d8f7
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "udtBCU56xcmd",
-    "DataType": {
-     "IdType": 2,
-     "Id": "5927bd74f01a3e73fa6ba9fbbdf7d8f7",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "Reset",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Start",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "AirEn",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Purge",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "free1",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "MenoxEn",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Open",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Close",
-      "DataType": {
-       "Id": 1
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtBCU56xcmd"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: 'AB:1769_DI16:I:0'
-  Id: g=d36308883109f53c766821fcd3f536e0
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "AB:1769_DI16:I:0",
-    "DataType": {
-     "IdType": 2,
-     "Id": "d36308883109f53c766821fcd3f536e0",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "Fault",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "Data",
-      "DataType": {
-       "Id": 4
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"AB:1769_DI16:I:0"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: 'AB:1769_DO16:O:0'
-  Id: g=8beddccac5f815d9e7ba1324a6d32881
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "AB:1769_DO16:O:0",
-    "DataType": {
-     "IdType": 2,
-     "Id": "8beddccac5f815d9e7ba1324a6d32881",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "Data",
-      "DataType": {
-       "Id": 4
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"AB:1769_DO16:O:0"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: udtAutoStartDay
-  Id: g=5eb00c10b806a8cd9e878bfb66975fee
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "udtAutoStartDay",
-    "DataType": {
-     "IdType": 2,
-     "Id": "5eb00c10b806a8cd9e878bfb66975fee",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "Hour",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Minute",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "En",
-      "DataType": {
-       "Id": 1
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtAutoStartDay"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: 'AB:1769_IT6:C:0'
-  Id: g=5731945dfda13dd152fe031a7ff1be1d
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "AB:1769_IT6:C:0",
-    "DataType": {
-     "IdType": 2,
-     "Id": "5731945dfda13dd152fe031a7ff1be1d",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "Ch0Config",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Ch0Filter_0",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch0Filter_1",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch0Filter_2",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch0OpenWire_5",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch0OpenWire_6",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch0TempMode",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch0SensorType_8",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch0SensorType_9",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch0SensorType_10",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch0SensorType_11",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch0DataFormat_12",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch0DataFormat_13",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch0DataFormat_14",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch0En",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch1Config",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Ch1Filter_0",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch1Filter_1",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch1Filter_2",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch1OpenWire_5",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch1OpenWire_6",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch1TempMode",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch1SensorType_8",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch1SensorType_9",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch1SensorType_10",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch1SensorType_11",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch1DataFormat_12",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch1DataFormat_13",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch1DataFormat_14",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch1En",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch2Config",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Ch2Filter_0",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch2Filter_1",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch2Filter_2",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch2OpenWire_5",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch2OpenWire_6",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch2TempMode",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch2SensorType_8",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch2SensorType_9",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch2SensorType_10",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch2SensorType_11",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch2DataFormat_12",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch2DataFormat_13",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch2DataFormat_14",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch2En",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch3Config",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Ch3Filter_0",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch3Filter_1",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch3Filter_2",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch3OpenWire_5",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch3OpenWire_6",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch3TempMode",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch3SensorType_8",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch3SensorType_9",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch3SensorType_10",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch3SensorType_11",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch3DataFormat_12",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch3DataFormat_13",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch3DataFormat_14",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch3En",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch4Config",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Ch4Filter_0",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch4Filter_1",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch4Filter_2",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch4OpenWire_5",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch4OpenWire_6",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch4TempMode",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch4SensorType_8",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch4SensorType_9",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch4SensorType_10",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch4SensorType_11",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch4DataFormat_12",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch4DataFormat_13",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch4DataFormat_14",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch4En",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch5Config",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Ch5Filter_0",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch5Filter_1",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch5Filter_2",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch5OpenWire_5",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch5OpenWire_6",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch5TempMode",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch5SensorType_8",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch5SensorType_9",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch5SensorType_10",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch5SensorType_11",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch5DataFormat_12",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch5DataFormat_13",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch5DataFormat_14",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ch5En",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ModuleConfig",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "DisableCyclicCal",
-      "DataType": {
-       "Id": 1
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"AB:1769_IT6:C:0"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: '_0015:935700_001_90D03083:I:0'
-  Id: g=518da79dfae9c594f5d71d70f717e503
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "_0015:935700_001_90D03083:I:0",
-    "DataType": {
-     "IdType": 2,
-     "Id": "518da79dfae9c594f5d71d70f717e503",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "ConnectionFaulted",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Data",
-      "DataType": {
-       "Id": 2
       },
       "ValueRank": "OneDimension",
-      "ArrayDimensions": [446]
+      "ArrayDimensions": [10]
      }]
    }
-  DisplayName: {"LocaleId":"","Text":"_0015:935700_001_90D03083:I:0"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: '_0015:935700_001_9E8B7B4E:O:0'
-  Id: g=88e0d45bbaad617390fb4e61b8105e01
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "_0015:935700_001_9E8B7B4E:O:0",
-    "DataType": {
-     "IdType": 2,
-     "Id": "88e0d45bbaad617390fb4e61b8105e01",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "Data",
-      "DataType": {
-       "Id": 2
-      },
-      "ValueRank": "OneDimension",
-      "ArrayDimensions": [260]
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"_0015:935700_001_9E8B7B4E:O:0"}
+  DisplayName: {"LocaleId":"","Text":"udtBarLoader"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -6014,159 +6418,27 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: udtBCUcmd
-  Id: g=d56b568dbf868c9614b77923bf7c548b
+  Name: udtBlower
+  Id: g=54c5551112b223be470a0ab7f3faf051
   Supertype: Structure
   StructDefinition: 
    {
-    "Name": "udtBCUcmd",
+    "Name": "udtBlower",
     "DataType": {
      "IdType": 2,
-     "Id": "d56b568dbf868c9614b77923bf7c548b",
+     "Id": "54c5551112b223be470a0ab7f3faf051",
      "Namespace": 32
     },
     "Fields": [{
-      "Name": "Reset",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Start1",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ExtAirEN",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "PurgeEN",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Start2",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "MenoxEN",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "resrv06",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "resrv07",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "AuxGas",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "OptOut",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "_2ndCool",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "resrv13",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "resrv14",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "resrv15",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "resrv16",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "resrv17",
-      "DataType": {
-       "Id": 1
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtBCUcmd"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: udtPyroStd4Safety
-  Id: g=057ad809edc33c29c27d660cbf0ba146
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "udtPyroStd4Safety",
-    "DataType": {
-     "IdType": 2,
-     "Id": "057ad809edc33c29c27d660cbf0ba146",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "PS",
+      "Name": "VFD",
       "DataType": {
        "IdType": 2,
-       "Id": "7be64bf96fcce454d398a0e1f2955da4",
-       "Namespace": 32
-      },
-      "ValueRank": "OneDimension",
-      "ArrayDimensions": [2]
-     },{
-      "Name": "Fans",
-      "DataType": {
-       "IdType": 2,
-       "Id": "76205d25d6290834d99bee4231f12b81",
-       "Namespace": 32
-      }
-     },{
-      "Name": "MeshBeltOn",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "SysOn",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Flt",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "@AlarmSet",
-      "DataType": {
-       "IdType": 2,
-       "Id": "d502afceeb8d304c32e9ba72b3e8b74c",
+       "Id": "c8e4bf62b7530f51b6068c43e57c1cba",
        "Namespace": 32
       }
      }]
    }
-  DisplayName: {"LocaleId":"","Text":"udtPyroStd4Safety"}
+  DisplayName: {"LocaleId":"","Text":"udtBlower"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -6253,6 +6525,87 @@ Children:
      }]
    }
   DisplayName: {"LocaleId":"","Text":"udtVFDStatus"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udtVFDSetup
+  Id: g=b3fb203cfcc2956c209e4c9cd93038c2
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtVFDSetup",
+    "DataType": {
+     "IdType": 2,
+     "Id": "b3fb203cfcc2956c209e4c9cd93038c2",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Accel",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Decel",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Freq",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "JogSpeed",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Speed",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "ShearPin",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Mult",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "JogLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Dir",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Start",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "JogFwd",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "JogRev",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtVFDSetup"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -6380,6 +6733,112 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
+  Name: udtWBControl
+  Id: g=e61f6b131547586473a3d26b640ddba6
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtWBControl",
+    "DataType": {
+     "IdType": 2,
+     "Id": "e61f6b131547586473a3d26b640ddba6",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "FULLAuto",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "WBManual",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "WBAuto",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "WBReverse",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "INFEEDManual",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OUTFEEDManual",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "WBMaintenance",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "INFEEDMaintenance",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OUTFEEDMaintenance",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "INFEEDAuto",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OUTFEEDAuto",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FULLManual",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FULLMaintenance",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "WBFullyLoaded",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "INITIALIZE_BARTRACKING",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Enable",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "BarAtExitTime",
+      "DataType": {
+       "Id": 10
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtWBControl"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
   Name: udtBFlt
   Id: g=c7fad7dbc19cba8cbfa6176d8510e8ae
   Supertype: Structure
@@ -6431,110 +6890,50 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: udtWBFirstArticle
-  Id: g=08c0f69a55587f8ecca345b470aea93b
+  Name: OEC_WBF_REC
+  Id: g=f42938a30c157ed794c83896f81c282e
   Supertype: Structure
   StructDefinition: 
    {
-    "Name": "udtWBFirstArticle",
+    "Name": "OEC_WBF_REC",
     "DataType": {
      "IdType": 2,
-     "Id": "08c0f69a55587f8ecca345b470aea93b",
+     "Id": "f42938a30c157ed794c83896f81c282e",
      "Namespace": 32
     },
     "Fields": [{
-      "Name": "ctdQty",
+      "Name": "mpiFce",
       "DataType": {
-       "IdType": 2,
-       "Id": "971904ad9031e34fac74afb7df514add",
-       "Namespace": 32
+       "Id": 10
       }
      },{
-      "Name": "ctdSkipQty",
+      "Name": "mpiTmpr",
       "DataType": {
-       "IdType": 2,
-       "Id": "971904ad9031e34fac74afb7df514add",
-       "Namespace": 32
+       "Id": 10
       }
      },{
-      "Name": "Qty",
+      "Name": "mpiQuench",
       "DataType": {
-       "Id": 4
+       "Id": 10
       }
      },{
-      "Name": "SkipQty",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Spare_1",
+      "Name": "RecBools",
       "DataType": {
        "Id": 6
       }
      },{
-      "Name": "Spare_2",
+      "Name": "SpareReal",
       "DataType": {
-       "Id": 6
+       "Id": 10
+      }
+     },{
+      "Name": "SpareDINT",
+      "DataType": {
+       "Id": 10
       }
      }]
    }
-  DisplayName: {"LocaleId":"","Text":"udtWBFirstArticle"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: COUNTER
-  Id: g=971904ad9031e34fac74afb7df514add
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "COUNTER",
-    "DataType": {
-     "IdType": 2,
-     "Id": "971904ad9031e34fac74afb7df514add",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "PRE",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "ACC",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "CU",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CD",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "DN",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "OV",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "UN",
-      "DataType": {
-       "Id": 1
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"COUNTER"}
+  DisplayName: {"LocaleId":"","Text":"OEC_WBF_REC"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -7027,158 +7426,6 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: udtTemp
-  Id: g=f14326ae430dd7a863ba8f912cdc66c2
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "udtTemp",
-    "DataType": {
-     "IdType": 2,
-     "Id": "f14326ae430dd7a863ba8f912cdc66c2",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "SPRem",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "SPLoc",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "SPAct",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "Raw",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "Offset",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "PV",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "HTLSP",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "HTLPV",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "CV",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "CV_MAN",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "CV_Man_C",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "CV_C",
-      "DataType": {
-       "Id": 10
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtTemp"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: udtFFault
-  Id: g=7ae0f51a39003b2ef87ca25c6a723c36
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "udtFFault",
-    "DataType": {
-     "IdType": 2,
-     "Id": "7ae0f51a39003b2ef87ca25c6a723c36",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "Shutdown",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Warning",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "AllBurnersOff",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "AllBurnersDIS",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "AllBurnersFlt",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "StatusCode",
-      "DataType": {
-       "Id": 2
-      }
-     },{
-      "Name": "TCZ1C",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "TCZ2C",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "TCZ3C",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "TCZ4C",
-      "DataType": {
-       "Id": 1
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtFFault"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
   Name: udtLimits
   Id: g=e880a9002d5dd808a0dad706a6c6e805
   Supertype: Structure
@@ -7408,67 +7655,6 @@ Children:
      }]
    }
   DisplayName: {"LocaleId":"","Text":"udtLimits"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: udtPyroHMI
-  Id: g=aa8541fa84868355c38f9f512591cc55
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "udtPyroHMI",
-    "DataType": {
-     "IdType": 2,
-     "Id": "aa8541fa84868355c38f9f512591cc55",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "BurnerEn",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Start",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Stop",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Reset",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "AM_H",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "AM_C",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CoolingCtl",
-      "DataType": {
-       "Id": 2
-      }
-     },{
-      "Name": "ExhaustCtl",
-      "DataType": {
-       "Id": 2
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtPyroHMI"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -7932,57 +8118,6 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: udtInfCmd
-  Id: g=0e970da0b7ea27a59c31ae3c55487c15
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "udtInfCmd",
-    "DataType": {
-     "IdType": 2,
-     "Id": "0e970da0b7ea27a59c31ae3c55487c15",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "JOG",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "STEP",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ON",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "BARREQUEST",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CablePull",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "VFDSpeed",
-      "DataType": {
-       "Id": 6
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtInfCmd"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
   Name: udtAutoStartNext
   Id: g=f2a84dbc971a3a3bfb7d76404a7f716f
   Supertype: Structure
@@ -8019,57 +8154,6 @@ Children:
      }]
    }
   DisplayName: {"LocaleId":"","Text":"udtAutoStartNext"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: OEC_WBF_REC
-  Id: g=f42938a30c157ed794c83896f81c282e
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "OEC_WBF_REC",
-    "DataType": {
-     "IdType": 2,
-     "Id": "f42938a30c157ed794c83896f81c282e",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "mpiFce",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "mpiTmpr",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "mpiQuench",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "RecBools",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "SpareReal",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "SpareDINT",
-      "DataType": {
-       "Id": 10
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"OEC_WBF_REC"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -8194,6 +8278,20 @@ Children:
        "Namespace": 32
       }
      },{
+      "Name": "FansEN",
+      "DataType": {
+       "IdType": 2,
+       "Id": "76205d25d6290834d99bee4231f12b81",
+       "Namespace": 32
+      }
+     },{
+      "Name": "FansFlt",
+      "DataType": {
+       "IdType": 2,
+       "Id": "76205d25d6290834d99bee4231f12b81",
+       "Namespace": 32
+      }
+     },{
       "Name": "CooldownTime",
       "DataType": {
        "Id": 10
@@ -8253,7 +8351,7 @@ Children:
      },{
       "Name": "Minutes",
       "DataType": {
-       "Id": 2
+       "Id": 4
       }
      },{
       "Name": "EN",
@@ -8400,6 +8498,67 @@ Children:
      }]
    }
   DisplayName: {"LocaleId":"","Text":"udtPyroSafetyOut"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udtPyroHMI
+  Id: g=aa8541fa84868355c38f9f512591cc55
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtPyroHMI",
+    "DataType": {
+     "IdType": 2,
+     "Id": "aa8541fa84868355c38f9f512591cc55",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "BurnerEn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Start",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Stop",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Reset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "AM_H",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "AM_C",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CoolingCtl",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "ExhaustCtl",
+      "DataType": {
+       "Id": 2
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtPyroHMI"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -8581,6 +8740,67 @@ Children:
      }]
    }
   DisplayName: {"LocaleId":"","Text":"udtBCU56x"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udtBCU56xcmd
+  Id: g=5927bd74f01a3e73fa6ba9fbbdf7d8f7
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtBCU56xcmd",
+    "DataType": {
+     "IdType": 2,
+     "Id": "5927bd74f01a3e73fa6ba9fbbdf7d8f7",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Reset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Start",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "AirEn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Purge",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "free1",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "MenoxEn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Open",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Close",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtBCU56xcmd"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -8995,6 +9215,87 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
+  Name: udtTemp
+  Id: g=f14326ae430dd7a863ba8f912cdc66c2
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtTemp",
+    "DataType": {
+     "IdType": 2,
+     "Id": "f14326ae430dd7a863ba8f912cdc66c2",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "SPRem",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "SPLoc",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "SPAct",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Raw",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Offset",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "PV",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "HTLSP",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "HTLPV",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "CV",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "CV_MAN",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "CV_Man_C",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "CV_C",
+      "DataType": {
+       "Id": 10
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtTemp"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
   Name: udtPyroCfg
   Id: g=f8c3520f5c4f3f77ae16ebec6fcef3b7
   Supertype: Structure
@@ -9024,57 +9325,6 @@ Children:
      }]
    }
   DisplayName: {"LocaleId":"","Text":"udtPyroCfg"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: udtPyroPS
-  Id: g=7be64bf96fcce454d398a0e1f2955da4
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "udtPyroPS",
-    "DataType": {
-     "IdType": 2,
-     "Id": "7be64bf96fcce454d398a0e1f2955da4",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "LGPS",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "HGPS",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CAPS",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "PPos_H",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "PPos_C",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "LOPos",
-      "DataType": {
-       "Id": 1
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtPyroPS"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -9369,142 +9619,6 @@ Children:
      }]
    }
   DisplayName: {"LocaleId":"","Text":"udtPyroFans"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: udtQTOrienter
-  Id: g=0b8ed19754533addaa1dba7153e36c43
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "udtQTOrienter",
-    "DataType": {
-     "IdType": 2,
-     "Id": "0b8ed19754533addaa1dba7153e36c43",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "tmrSettling",
-      "DataType": {
-       "IdType": 2,
-       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
-       "Namespace": 32
-      }
-     },{
-      "Name": "tmrGateFlt",
-      "DataType": {
-       "IdType": 2,
-       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
-       "Namespace": 32
-      }
-     },{
-      "Name": "tmrSpringGate1Delay",
-      "DataType": {
-       "IdType": 2,
-       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
-       "Namespace": 32
-      }
-     },{
-      "Name": "tmrSpringGate2Delay",
-      "DataType": {
-       "IdType": 2,
-       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
-       "Namespace": 32
-      }
-     },{
-      "Name": "tmrWait2DetectSpring",
-      "DataType": {
-       "IdType": 2,
-       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
-       "Namespace": 32
-      }
-     },{
-      "Name": "EStop_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Dual_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "MemReset_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Reset_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "GateUp_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "TiltExtended_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "FarCylExtended_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "FarCylMiddle_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "GateSolenoid_o",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "TiltSolenoid_o",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CoilAtGate",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "SpringGate1",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "SpringDetectGate1",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "SpringGate2",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CycleRun",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "FarSolenoid_o",
-      "DataType": {
-       "Id": 1
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtQTOrienter"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -9967,6 +10081,67 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
+  Name: udtTOD
+  Id: g=65e95acd127946dee3bfa405863f9d3a
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtTOD",
+    "DataType": {
+     "IdType": 2,
+     "Id": "65e95acd127946dee3bfa405863f9d3a",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "DayofWeek",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "CurrentDayofWeek",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Hour",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Minute",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "DayOfWeekBits",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Enable",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Disable",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Saturday",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtTOD"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
   Name: udtPyroSafety
   Id: g=2ae772def4019ae67521eed76dec3e62
   Supertype: Structure
@@ -10074,6 +10249,336 @@ Children:
      }]
    }
   DisplayName: {"LocaleId":"","Text":"udtPyroLimits"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udtZone
+  Id: g=d7ec4ab38f5613a7e1ac8eb9b6227bf6
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtZone",
+    "DataType": {
+     "IdType": 2,
+     "Id": "d7ec4ab38f5613a7e1ac8eb9b6227bf6",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Heat",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Cool",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "BurnerList",
+      "DataType": {
+       "Id": 6
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [10]
+     },{
+      "Name": "NumBurners",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "BurnerOnTimes",
+      "DataType": {
+       "Id": 6
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [10]
+     },{
+      "Name": "SR_Point",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "SR_DB",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "PID",
+      "DataType": {
+       "IdType": 2,
+       "Id": "bb024e2599b7bbc695b5fd089009ece8",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Temp",
+      "DataType": {
+       "IdType": 2,
+       "Id": "f14326ae430dd7a863ba8f912cdc66c2",
+       "Namespace": 32
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtZone"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udtQTSys
+  Id: g=e595f89c690b155884793d76af888041
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtQTSys",
+    "DataType": {
+     "IdType": 2,
+     "Id": "e595f89c690b155884793d76af888041",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "Mem",
+      "DataType": {
+       "IdType": 2,
+       "Id": "8639605c3e245d84f4779662afc58020",
+       "Namespace": 32
+      }
+     },{
+      "Name": "tmrLoadSpring",
+      "DataType": {
+       "IdType": 2,
+       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
+       "Namespace": 32
+      }
+     },{
+      "Name": "tmrRunoutTrigger",
+      "DataType": {
+       "IdType": 2,
+       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
+       "Namespace": 32
+      }
+     },{
+      "Name": "RecipeItems",
+      "DataType": {
+       "Id": 6
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [20]
+     },{
+      "Name": "Tracks",
+      "DataType": {
+       "Id": 6
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [1]
+     },{
+      "Name": "ctrCoils",
+      "DataType": {
+       "IdType": 2,
+       "Id": "971904ad9031e34fac74afb7df514add",
+       "Namespace": 32
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [30]
+     },{
+      "Name": "CoilCountsLstRun",
+      "DataType": {
+       "Id": 6
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [30]
+     },{
+      "Name": "BarDia",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Manual_QT",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "SpringsMissing",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "SpringsExtra",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "CoilCount",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "ConsoleReset_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ConsoleEstop_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "RunOut_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CableNear_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CableFar_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "PendPB1_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "PendPB2_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "PendSwitch1_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FireSystemActive_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SafetyMat_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "MotorOvl_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Run",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "MCR",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "RunORTest",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "QuenchComplete",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "QuenchAlmostComplete",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Empty",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "QT_fromManual",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "QT_fromLookup",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Runout",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtQTSys"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udtPyroStd4Safety
+  Id: g=057ad809edc33c29c27d660cbf0ba146
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtPyroStd4Safety",
+    "DataType": {
+     "IdType": 2,
+     "Id": "057ad809edc33c29c27d660cbf0ba146",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "PS",
+      "DataType": {
+       "IdType": 2,
+       "Id": "7be64bf96fcce454d398a0e1f2955da4",
+       "Namespace": 32
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [2]
+     },{
+      "Name": "Fans",
+      "DataType": {
+       "IdType": 2,
+       "Id": "76205d25d6290834d99bee4231f12b81",
+       "Namespace": 32
+      }
+     },{
+      "Name": "MeshBeltOn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SysOn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Flt",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "@AlarmSet",
+      "DataType": {
+       "IdType": 2,
+       "Id": "d502afceeb8d304c32e9ba72b3e8b74c",
+       "Namespace": 32
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtPyroStd4Safety"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -10789,196 +11294,44 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: udtQTSys
-  Id: g=e595f89c690b155884793d76af888041
+  Name: udtQTMemory
+  Id: g=8639605c3e245d84f4779662afc58020
   Supertype: Structure
   StructDefinition: 
    {
-    "Name": "udtQTSys",
+    "Name": "udtQTMemory",
     "DataType": {
      "IdType": 2,
-     "Id": "e595f89c690b155884793d76af888041",
+     "Id": "8639605c3e245d84f4779662afc58020",
      "Namespace": 32
     },
     "Fields": [{
-      "Name": "Mem",
-      "DataType": {
-       "IdType": 2,
-       "Id": "8639605c3e245d84f4779662afc58020",
-       "Namespace": 32
-      }
-     },{
-      "Name": "tmrLoadSpring",
+      "Name": "tmrDelay",
       "DataType": {
        "IdType": 2,
        "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
        "Namespace": 32
       }
      },{
-      "Name": "tmrRunoutTrigger",
+      "Name": "tmrPending",
       "DataType": {
        "IdType": 2,
        "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
        "Namespace": 32
       }
      },{
-      "Name": "RecipeItems",
-      "DataType": {
-       "Id": 6
-      },
-      "ValueRank": "OneDimension",
-      "ArrayDimensions": [20]
-     },{
-      "Name": "Tracks",
-      "DataType": {
-       "Id": 6
-      },
-      "ValueRank": "OneDimension",
-      "ArrayDimensions": [1]
-     },{
-      "Name": "ctrCoils",
-      "DataType": {
-       "IdType": 2,
-       "Id": "971904ad9031e34fac74afb7df514add",
-       "Namespace": 32
-      },
-      "ValueRank": "OneDimension",
-      "ArrayDimensions": [30]
-     },{
-      "Name": "CoilCountsLstRun",
-      "DataType": {
-       "Id": 6
-      },
-      "ValueRank": "OneDimension",
-      "ArrayDimensions": [30]
-     },{
-      "Name": "BarDia",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "Manual_QT",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "SpringsMissing",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "SpringsExtra",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "CoilCount",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "ConsoleReset_i",
+      "Name": "Pending",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "ConsoleEstop_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "RunOut_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CableNear_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "CableFar_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "PendPB1_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "PendPB2_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "PendSwitch1_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "FireSystemActive_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "SafetyMat_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "MotorOvl_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Run",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "MCR",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "RunORTest",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "QuenchComplete",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "QuenchAlmostComplete",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Empty",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "QT_fromManual",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "QT_fromLookup",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Runout",
+      "Name": "Reset",
       "DataType": {
        "Id": 1
       }
      }]
    }
-  DisplayName: {"LocaleId":"","Text":"udtQTSys"}
+  DisplayName: {"LocaleId":"","Text":"udtQTMemory"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -10986,61 +11339,191 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: udtQTConveyor
-  Id: g=f63755e9b2e069b0fb41f204b9a3fe64
+  Name: COUNTER
+  Id: g=971904ad9031e34fac74afb7df514add
   Supertype: Structure
   StructDefinition: 
    {
-    "Name": "udtQTConveyor",
+    "Name": "COUNTER",
     "DataType": {
      "IdType": 2,
-     "Id": "f63755e9b2e069b0fb41f204b9a3fe64",
+     "Id": "971904ad9031e34fac74afb7df514add",
      "Namespace": 32
     },
     "Fields": [{
-      "Name": "tmrCreepOn",
+      "Name": "PRE",
       "DataType": {
-       "IdType": 2,
-       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
-       "Namespace": 32
+       "Id": 6
       }
      },{
-      "Name": "tmrCreepOff",
+      "Name": "ACC",
       "DataType": {
-       "IdType": 2,
-       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
-       "Namespace": 32
+       "Id": 6
       }
      },{
-      "Name": "tmrCreepMode",
-      "DataType": {
-       "IdType": 2,
-       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
-       "Namespace": 32
-      }
-     },{
-      "Name": "InPos_i",
+      "Name": "CU",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "EN",
+      "Name": "CD",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "Creeping",
+      "Name": "DN",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "ManualMove",
+      "Name": "OV",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "UN",
       "DataType": {
        "Id": 1
       }
      }]
    }
-  DisplayName: {"LocaleId":"","Text":"udtQTConveyor"}
+  DisplayName: {"LocaleId":"","Text":"COUNTER"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udtQTOrienter
+  Id: g=0b8ed19754533addaa1dba7153e36c43
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtQTOrienter",
+    "DataType": {
+     "IdType": 2,
+     "Id": "0b8ed19754533addaa1dba7153e36c43",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "tmrSettling",
+      "DataType": {
+       "IdType": 2,
+       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
+       "Namespace": 32
+      }
+     },{
+      "Name": "tmrGateFlt",
+      "DataType": {
+       "IdType": 2,
+       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
+       "Namespace": 32
+      }
+     },{
+      "Name": "tmrSpringGate1Delay",
+      "DataType": {
+       "IdType": 2,
+       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
+       "Namespace": 32
+      }
+     },{
+      "Name": "tmrSpringGate2Delay",
+      "DataType": {
+       "IdType": 2,
+       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
+       "Namespace": 32
+      }
+     },{
+      "Name": "tmrWait2DetectSpring",
+      "DataType": {
+       "IdType": 2,
+       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
+       "Namespace": 32
+      }
+     },{
+      "Name": "EStop_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Dual_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "MemReset_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Reset_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "GateUp_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "TiltExtended_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FarCylExtended_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FarCylMiddle_i",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "GateSolenoid_o",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "TiltSolenoid_o",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CoilAtGate",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SpringGate1",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SpringDetectGate1",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SpringGate2",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CycleRun",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FarSolenoid_o",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtQTOrienter"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -11124,190 +11607,6 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: udtQTLights
-  Id: g=5ddddc8e65b1e085307c08dbd652f43b
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "udtQTLights",
-    "DataType": {
-     "IdType": 2,
-     "Id": "5ddddc8e65b1e085307c08dbd652f43b",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "Test_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "OilLow_o",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "HeaterOn_o",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ChillerOn_o",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "SludgeOn_o",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "SludgeFull_o",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "HeaterFlt_o",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Fault_o",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Green_o",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Amber_o",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Red_o",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "White_o",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "MemReset_o",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "OilTemp_o",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ready4Spring_o",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "NoFlow_o",
-      "DataType": {
-       "Id": 1
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtQTLights"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: udtQTPyro
-  Id: g=4caf2c1809069e40049e2ce3c1786be7
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "udtQTPyro",
-    "DataType": {
-     "IdType": 2,
-     "Id": "4caf2c1809069e40049e2ce3c1786be7",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "tmrGate",
-      "DataType": {
-       "IdType": 2,
-       "Id": "427bbec3c72fa274ddc1ab5fde4dbf90",
-       "Namespace": 32
-      }
-     },{
-      "Name": "DispVel",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "TravelTime",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "TravelTime_Man",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "CalcFreq",
-      "DataType": {
-       "Id": 10
-      }
-     },{
-      "Name": "FreqIn",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "TiltExtended_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Ready_i",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "TraySol_o",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "TiltExtended_Latch",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "LoadCycle",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "PTT_Man",
-      "DataType": {
-       "Id": 1
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtQTPyro"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
   Name: udtBar
   Id: g=ff56d20c92f65e36b3fdce8fed2af6b8
   Supertype: Structure
@@ -11383,137 +11682,6 @@ Children:
      }]
    }
   DisplayName: {"LocaleId":"","Text":"udtQTTracking"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: udtWBCmd
-  Id: g=4d675ba44e4cbd4fc6c448b4737de49a
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "udtWBCmd",
-    "DataType": {
-     "IdType": 2,
-     "Id": "4d675ba44e4cbd4fc6c448b4737de49a",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "CoilerBarRequest",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "HydBarRequest",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "STEP",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Down",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Up",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Forward",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Back",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Main_Valve",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Down_Valve",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Up_Valve",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Forward_Valve",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Back_Valve",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "BarReadyLight",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Cycle",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ReverseCycle",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "ReverseCycle_Active",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "FillWB",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "MoveBarsToEnd",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "LoadFirstArticle",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "SkipEN",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "SetWBBckDwnPos",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "SetWBFwdUpPos",
-      "DataType": {
-       "Id": 1
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtWBCmd"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -11639,135 +11807,6 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: udtTOD
-  Id: g=65e95acd127946dee3bfa405863f9d3a
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "udtTOD",
-    "DataType": {
-     "IdType": 2,
-     "Id": "65e95acd127946dee3bfa405863f9d3a",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "DayofWeek",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "CurrentDayofWeek",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Hour",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "Minute",
-      "DataType": {
-       "Id": 4
-      }
-     },{
-      "Name": "DayOfWeekBits",
-      "DataType": {
-       "Id": 2
-      }
-     },{
-      "Name": "Enable",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Disable",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Saturday",
-      "DataType": {
-       "Id": 1
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtTOD"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: TNI_Recipe
-  Id: g=67063970e4b97fe9c64886184d399241
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "TNI_Recipe",
-    "DataType": {
-     "IdType": 2,
-     "Id": "67063970e4b97fe9c64886184d399241",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "Rec_Name",
-      "DataType": {
-       "Id": 4
-      },
-      "ValueRank": "OneDimension",
-      "ArrayDimensions": [20]
-     },{
-      "Name": "Rec_Time",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "Rec_A",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "Rec_B",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "Rec_C",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "Rec_D",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "Rec_E",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "Rec_F",
-      "DataType": {
-       "Id": 6
-      }
-     },{
-      "Name": "Rec_G",
-      "DataType": {
-       "Id": 6
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"TNI_Recipe"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
   Name: udtWB
   Id: g=828dd5714a03dae10b8dceefb92fd5b5
   Supertype: Structure
@@ -11833,6 +11872,13 @@ Children:
       "DataType": {
        "IdType": 2,
        "Id": "28aebf81a1c4cf7bd9745ba970879608",
+       "Namespace": 32
+      }
+     },{
+      "Name": "_1stArticle",
+      "DataType": {
+       "IdType": 2,
+       "Id": "08c0f69a55587f8ecca345b470aea93b",
        "Namespace": 32
       }
      },{
@@ -12055,6 +12101,137 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
+  Name: udtWBCmd
+  Id: g=4d675ba44e4cbd4fc6c448b4737de49a
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtWBCmd",
+    "DataType": {
+     "IdType": 2,
+     "Id": "4d675ba44e4cbd4fc6c448b4737de49a",
+     "Namespace": 32
+    },
+    "Fields": [{
+      "Name": "CoilerBarRequest",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "HydBarRequest",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "STEP",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Down",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Up",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Forward",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Back",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Main_Valve",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Down_Valve",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Up_Valve",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Forward_Valve",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Back_Valve",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "BarReadyLight",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Cycle",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ReverseCycle",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ReverseCycle_Active",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FillWB",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "MoveBarsToEnd",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "LoadFirstArticle",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SkipEN",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SetWBBckDwnPos",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SetWBFwdUpPos",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtWBCmd"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
   Name: udtWBStatus
   Id: g=7124dc4ad25699b0249a49af93ffb303
   Supertype: Structure
@@ -12119,143 +12296,6 @@ Children:
      }]
    }
   DisplayName: {"LocaleId":"","Text":"udtWBStatus"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: udtWBControl
-  Id: g=e61f6b131547586473a3d26b640ddba6
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "udtWBControl",
-    "DataType": {
-     "IdType": 2,
-     "Id": "e61f6b131547586473a3d26b640ddba6",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "FULLAuto",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "WBManual",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "WBAuto",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "WBReverse",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "INFEEDManual",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "OUTFEEDManual",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "WBMaintenance",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "INFEEDMaintenance",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "OUTFEEDMaintenance",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "INFEEDAuto",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "OUTFEEDAuto",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "FULLManual",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "FULLMaintenance",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "WBFullyLoaded",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "INITIALIZE_BARTRACKING",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "Enable",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "BarAtExitTime",
-      "DataType": {
-       "Id": 10
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtWBControl"}
-  Children:
-  - Name: ns=0;Default Binary
-    Type: DataTypeEncodingType
-    ModellingRule: None
-    DisplayName: {"LocaleId":"","Text":"Default Binary"}
-    ReferenceType: HasEncoding
-- Class: DataType
-  Name: udtWBFaults
-  Id: g=b56d7b8d3a0edc9b87e289b661502d54
-  Supertype: Structure
-  StructDefinition: 
-   {
-    "Name": "udtWBFaults",
-    "DataType": {
-     "IdType": 2,
-     "Id": "b56d7b8d3a0edc9b87e289b661502d54",
-     "Namespace": 32
-    },
-    "Fields": [{
-      "Name": "New",
-      "DataType": {
-       "Id": 1
-      }
-     },{
-      "Name": "HydPlant",
-      "DataType": {
-       "Id": 1
-      }
-     }]
-   }
-  DisplayName: {"LocaleId":"","Text":"udtWBFaults"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType
@@ -12433,73 +12473,84 @@ Children:
     DisplayName: {"LocaleId":"","Text":"Default Binary"}
     ReferenceType: HasEncoding
 - Class: DataType
-  Name: udtZone
-  Id: g=d7ec4ab38f5613a7e1ac8eb9b6227bf6
+  Name: udtWBFirstArticle
+  Id: g=08c0f69a55587f8ecca345b470aea93b
   Supertype: Structure
   StructDefinition: 
    {
-    "Name": "udtZone",
+    "Name": "udtWBFirstArticle",
     "DataType": {
      "IdType": 2,
-     "Id": "d7ec4ab38f5613a7e1ac8eb9b6227bf6",
+     "Id": "08c0f69a55587f8ecca345b470aea93b",
      "Namespace": 32
     },
     "Fields": [{
-      "Name": "Heat",
+      "Name": "ctdQty",
+      "DataType": {
+       "IdType": 2,
+       "Id": "971904ad9031e34fac74afb7df514add",
+       "Namespace": 32
+      }
+     },{
+      "Name": "ctdSkipQty",
+      "DataType": {
+       "IdType": 2,
+       "Id": "971904ad9031e34fac74afb7df514add",
+       "Namespace": 32
+      }
+     },{
+      "Name": "Qty",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "SkipQty",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Spare_1",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Spare_2",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "CountDown1stArticle",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "Cool",
+      "Name": "CountDownSkip",
       "DataType": {
        "Id": 1
       }
      },{
-      "Name": "BurnerList",
+      "Name": "_1stArticleDN",
       "DataType": {
-       "Id": 6
-      },
-      "ValueRank": "OneDimension",
-      "ArrayDimensions": [10]
-     },{
-      "Name": "NumBurners",
-      "DataType": {
-       "Id": 6
+       "Id": 1
       }
      },{
-      "Name": "BurnerOnTimes",
+      "Name": "SkipDn",
       "DataType": {
-       "Id": 6
-      },
-      "ValueRank": "OneDimension",
-      "ArrayDimensions": [10]
-     },{
-      "Name": "SR_Point",
-      "DataType": {
-       "Id": 10
+       "Id": 1
       }
      },{
-      "Name": "SR_DB",
+      "Name": "Spare_BOOL1",
       "DataType": {
-       "Id": 10
+       "Id": 1
       }
      },{
-      "Name": "PID",
+      "Name": "Spare_BOOL2",
       "DataType": {
-       "IdType": 2,
-       "Id": "bb024e2599b7bbc695b5fd089009ece8",
-       "Namespace": 32
-      }
-     },{
-      "Name": "Temp",
-      "DataType": {
-       "IdType": 2,
-       "Id": "f14326ae430dd7a863ba8f912cdc66c2",
-       "Namespace": 32
+       "Id": 1
       }
      }]
    }
-  DisplayName: {"LocaleId":"","Text":"udtZone"}
+  DisplayName: {"LocaleId":"","Text":"udtWBFirstArticle"}
   Children:
   - Name: ns=0;Default Binary
     Type: DataTypeEncodingType

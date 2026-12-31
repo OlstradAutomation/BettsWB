@@ -59643,7 +59643,7 @@ Children:
     DataType: String
     Value: "daycounter"
 - Name: FirstArticle
-  Type: udtWBFirstArticle
+  Type: RAEtherNetIPTagStructure
   DataType: udtWBFirstArticle
   Children:
   - Name: SymbolName
@@ -59819,6 +59819,10 @@ Children:
       Type: BaseDataVariableType
       DataType: String
       Value: "FirstArticle.Spare_2"
+  - Name: OriginalTypeId
+    Type: BaseDataVariableType
+    DataType: NodeId
+    Value: "/Objects/BettsWB/CommDrivers/RAEtherNet_IPDriver1/RAEtherNet_IPStation1/Types/VariableTypes/udtWBFirstArticle"
 - Name: Furnace
   Type: udtFurnace
   DataType: udtFurnace
@@ -62927,7 +62931,7 @@ Children:
     DataType: NodeId
     Value: "/Objects/BettsWB/CommDrivers/RAEtherNet_IPDriver1/RAEtherNet_IPStation1/Types/VariableTypes/udtOutfeed"
 - Name: Pyro
-  Type: udtPyro
+  Type: RAEtherNetIPTagStructure
   DataType: udtPyro
   Children:
   - Name: SymbolName
@@ -63001,7 +63005,7 @@ Children:
           Value: "Pyro.AutoStart.tmrAutoStart.DN"
     - Name: Minutes
       Type: RAEtherNetIPTag
-      DataType: SByte
+      DataType: Int16
       Children:
       - Name: SymbolName
         Type: BaseDataVariableType
@@ -67899,6 +67903,10 @@ Children:
         Type: BaseDataVariableType
         DataType: String
         Value: "Pyro.@AlarmSet.HighestSeverityAlarmType"
+  - Name: OriginalTypeId
+    Type: BaseDataVariableType
+    DataType: NodeId
+    Value: "/Objects/BettsWB/CommDrivers/RAEtherNet_IPDriver1/RAEtherNet_IPStation1/Types/VariableTypes/udtPyro"
 - Name: Pyro_nonSafety
   Type: udtPyroSafety
   DataType: udtPyroSafety
@@ -84290,6 +84298,231 @@ Children:
         Type: BaseDataVariableType
         DataType: String
         Value: "WB.Pos.Up"
+  - Name: _1stArticle
+    Type: udtWBFirstArticle
+    DataType: udtWBFirstArticle
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "WB._1stArticle"
+    - Name: BlockRead
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: ctdQty
+      Type: COUNTER
+      DataType: COUNTER
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "WB._1stArticle.ctdQty"
+      - Name: BlockRead
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: PRE
+        Type: RAEtherNetIPTag
+        DataType: Int32
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "WB._1stArticle.ctdQty.PRE"
+      - Name: ACC
+        Type: RAEtherNetIPTag
+        DataType: Int32
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "WB._1stArticle.ctdQty.ACC"
+      - Name: CU
+        Type: RAEtherNetIPTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "WB._1stArticle.ctdQty.CU"
+      - Name: CD
+        Type: RAEtherNetIPTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "WB._1stArticle.ctdQty.CD"
+      - Name: DN
+        Type: RAEtherNetIPTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "WB._1stArticle.ctdQty.DN"
+      - Name: OV
+        Type: RAEtherNetIPTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "WB._1stArticle.ctdQty.OV"
+      - Name: UN
+        Type: RAEtherNetIPTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "WB._1stArticle.ctdQty.UN"
+    - Name: ctdSkipQty
+      Type: COUNTER
+      DataType: COUNTER
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "WB._1stArticle.ctdSkipQty"
+      - Name: BlockRead
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: PRE
+        Type: RAEtherNetIPTag
+        DataType: Int32
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "WB._1stArticle.ctdSkipQty.PRE"
+      - Name: ACC
+        Type: RAEtherNetIPTag
+        DataType: Int32
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "WB._1stArticle.ctdSkipQty.ACC"
+      - Name: CU
+        Type: RAEtherNetIPTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "WB._1stArticle.ctdSkipQty.CU"
+      - Name: CD
+        Type: RAEtherNetIPTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "WB._1stArticle.ctdSkipQty.CD"
+      - Name: DN
+        Type: RAEtherNetIPTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "WB._1stArticle.ctdSkipQty.DN"
+      - Name: OV
+        Type: RAEtherNetIPTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "WB._1stArticle.ctdSkipQty.OV"
+      - Name: UN
+        Type: RAEtherNetIPTag
+        DataType: Boolean
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "WB._1stArticle.ctdSkipQty.UN"
+    - Name: Qty
+      Type: RAEtherNetIPTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "WB._1stArticle.Qty"
+    - Name: SkipQty
+      Type: RAEtherNetIPTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "WB._1stArticle.SkipQty"
+    - Name: Spare_1
+      Type: RAEtherNetIPTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "WB._1stArticle.Spare_1"
+    - Name: Spare_2
+      Type: RAEtherNetIPTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "WB._1stArticle.Spare_2"
+    - Name: CountDown1stArticle
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "WB._1stArticle.CountDown1stArticle"
+    - Name: CountDownSkip
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "WB._1stArticle.CountDownSkip"
+    - Name: _1stArticleDN
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "WB._1stArticle._1stArticleDN"
+    - Name: SkipDn
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "WB._1stArticle.SkipDn"
+    - Name: Spare_BOOL1
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "WB._1stArticle.Spare_BOOL1"
+    - Name: Spare_BOOL2
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "WB._1stArticle.Spare_BOOL2"
   - Name: tmrValveDelay
     Type: TIMER
     DataType: TIMER
